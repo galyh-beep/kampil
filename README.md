@@ -62,7 +62,7 @@ Kampil ditujukan untuk pemakaian pribadi, bukan untuk berbagi akses dengan tim. 
 - **Kunci otomatis setelah 5 menit** tidak dipakai, sehingga brankas tidak tertinggal dalam keadaan terbuka.
 - **Generator password** di kategori Akun Login, untuk membuat password baru yang kuat langsung di dalam aplikasi.
 - **Tampilan kode dengan nomor baris dan font berwarna** — script/kode yang disimpan di kategori Kode tampil dengan nomor baris di sisi kiri setiap baris dan syntax highlighting, sehingga kata kunci, string, komentar, angka, tag/atribut HTML, properti CSS, dan warna hex tampil dengan warna berbeda dan mudah dibaca.
-- **Format teks, daftar, blok kode, dan tabel di dalam Catatan** — isi catatan kini mendukung huruf tebal, miring, dan garis bawah, daftar bullet dan bernomor, blok kode, dan tabel. Teks yang diapit tiga backtick tampil sebagai kolom khusus dengan label bahasa, tombol Salin, nomor baris, dan font berwarna; teks yang ditulis sebagai tabel dengan pemisah `|` tampil sebagai tabel sungguhan yang bisa digulir. Teks biasa di luar keduanya tetap tampil sebagai paragraf biasa.
+- **Format teks, daftar, blok kode, dan tabel di dalam Catatan** — isi catatan kini mendukung huruf tebal, miring, dan garis bawah, daftar bullet, bernomor, dan berhuruf beserta turunannya lewat tabulasi, blok kode, dan tabel. Teks yang diapit tiga backtick tampil sebagai kolom khusus dengan label bahasa, tombol Salin, nomor baris, dan font berwarna; teks yang ditulis sebagai tabel dengan pemisah `|` tampil sebagai tabel sungguhan yang bisa digulir. Teks biasa di luar keduanya tetap tampil sebagai paragraf biasa.
 - **Kontak dengan banyak nomor dan email** — satu kontak bisa menyimpan nomor HP dan email lebih dari satu, masing-masing sebagai baris sendiri yang bisa ditambah, dihapus, dan disalin satu per satu.
 - **Folder di dalam tiap kategori** — kelompokkan item di Kontak, Rekening, Akun Login, Kode/Skrip, dan Catatan ke dalam folder buatanmu sendiri.
 - **Label lintas kategori dengan warna custom** — tandai item dari kategori berbeda dengan satu label yang sama, misalnya label untuk akun medsos, rekening bank, dan kode sekaligus. Label juga bisa ditempel ke folder.
@@ -284,7 +284,7 @@ Tampilan script/kode di kategori ini kini dilengkapi:
 
 Gunakan untuk info akses pendukung yang tidak masuk ke empat kategori lain: petunjuk pemulihan akun, lokasi penyimpanan dokumen penting, atau urutan langkah masuk ke layanan tertentu.
 
-Isi catatan kini mendukung **format teks (tebal, miring, garis bawah)**, **daftar bullet dan bernomor**, **blok kode**, dan **tabel** di dalam teks yang sama. Teks biasa di luar blok kode dan tabel tetap tampil sebagai paragraf biasa. Panduan aturan ini juga tampil di dalam editor catatan sebagai contoh singkat yang bisa disalin.
+Isi catatan kini mendukung **format teks (tebal, miring, garis bawah)**, **daftar bullet, bernomor, dan berhuruf**, **tabulasi/turunan**, **blok kode**, dan **tabel** di dalam teks yang sama. Teks biasa di luar blok kode dan tabel tetap tampil sebagai paragraf biasa. Panduan aturan ini juga tampil di dalam editor catatan sebagai contoh singkat yang bisa disalin.
 
 #### Format teks dan daftar
 
@@ -298,6 +298,7 @@ Daftar ditulis per baris:
 
 - **Poin bullet:** awali baris dengan `- ` (tanda minus lalu spasi). Baris-baris berurutan menjadi satu daftar bullet.
 - **Daftar bernomor:** awali baris dengan `1. `, `2. `, dan seterusnya. Nomor tampil dihitung otomatis berurutan dari 1, jadi angka yang ditulis tidak harus urut — menulis `1.` di semua baris pun tetap tampil 1, 2, 3.
+- **Daftar berhuruf:** awali baris dengan `a. `, `b. `, dan seterusnya untuk huruf kecil, atau `A. `, `B. `, dan seterusnya untuk huruf kapital. Huruf tampil dihitung otomatis berurutan dari a / A, jadi huruf yang ditulis tidak harus urut — menulis `a.` di semua baris pun tetap tampil a, b, c.
 
 Contoh:
 
@@ -312,6 +313,27 @@ Contoh:
         3. Simpan struk
 
 Format teks **tidak** diterapkan di dalam blok kode — isi blok kode selalu tampil apa adanya. Baris kosong mengakhiri daftar dan memulai paragraf baru.
+
+#### Tabulasi dan turunan
+
+Awali baris dengan tabulasi untuk menjorokkannya satu tingkat:
+
+- Tekan tombol **Tab** — di dalam kolom editor catatan, Tab menyisipkan tabulasi dan tidak memindahkan fokus keluar dari kolom. Di HP, pakai **2 spasi** sebagai pengganti Tab: tiap satu tab atau 2 spasi berarti satu tingkat menjorok.
+- **Butir yang menjorok menjadi turunan** (sub-butir) dari butir di atasnya — berlaku untuk bullet (`- `), daftar bernomor (`1. `), maupun daftar berhuruf (`a. ` / `A. `), dan bisa bertingkat lebih dari satu tingkat. Butir berhuruf bisa menjadi turunan di bawah butir angka atau bullet, dan sebaliknya butir angka atau bullet bisa menjadi turunan di bawah butir huruf. Turunan bernomor dan berhuruf memakai urutannya sendiri yang dihitung otomatis berurutan di dalam tingkatnya.
+- **Teks biasa yang menjorok** (bukan butir daftar) tampil sebagai paragraf menjorok — misalnya penjelasan tambahan di bawah sebuah butir daftar; di dalam daftar, paragraf seperti itu tampil di dalam butir di atasnya.
+- Format tebal/miring/garis bawah tetap berlaku di dalam teks yang menjorok dan di dalam turunan daftar. Blok kode dan tabel tidak terpengaruh aturan tabulasi ini.
+
+Contoh:
+
+        Rencana minggu ini:
+        - Belanja bulanan
+          - Susu dan roti
+          - Telur satu lusin
+          Yang promo didahulukan.
+        1. Siapkan dokumen
+          a. Fotokopi KTP
+          b. Cetak formulir
+        2. Datang ke kantor
 
 #### Blok kode di dalam catatan
 
