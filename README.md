@@ -62,7 +62,7 @@ Kampil ditujukan untuk pemakaian pribadi, bukan untuk berbagi akses dengan tim. 
 - **Kunci otomatis setelah 5 menit** tidak dipakai, sehingga brankas tidak tertinggal dalam keadaan terbuka.
 - **Generator password** di kategori Akun Login, untuk membuat password baru yang kuat langsung di dalam aplikasi.
 - **Tampilan kode dengan nomor baris dan font berwarna** — script/kode yang disimpan di kategori Kode tampil dengan nomor baris di sisi kiri setiap baris dan syntax highlighting, sehingga kata kunci, string, komentar, angka, tag/atribut HTML, properti CSS, dan warna hex tampil dengan warna berbeda dan mudah dibaca.
-- **Blok kode dan tabel di dalam Catatan** — isi catatan kini mendukung blok kode dan tabel. Teks yang diapit tiga backtick tampil sebagai kolom khusus dengan label bahasa, tombol Salin, nomor baris, dan font berwarna; teks yang ditulis sebagai tabel dengan pemisah `|` tampil sebagai tabel sungguhan yang bisa digulir. Teks biasa di luar keduanya tetap tampil sebagai paragraf biasa.
+- **Format teks, daftar, blok kode, dan tabel di dalam Catatan** — isi catatan kini mendukung huruf tebal, miring, dan garis bawah, daftar bullet dan bernomor, blok kode, dan tabel. Teks yang diapit tiga backtick tampil sebagai kolom khusus dengan label bahasa, tombol Salin, nomor baris, dan font berwarna; teks yang ditulis sebagai tabel dengan pemisah `|` tampil sebagai tabel sungguhan yang bisa digulir. Teks biasa di luar keduanya tetap tampil sebagai paragraf biasa.
 - **Kontak dengan banyak nomor dan email** — satu kontak bisa menyimpan nomor HP dan email lebih dari satu, masing-masing sebagai baris sendiri yang bisa ditambah, dihapus, dan disalin satu per satu.
 - **Folder di dalam tiap kategori** — kelompokkan item di Kontak, Rekening, Akun Login, Kode/Skrip, dan Catatan ke dalam folder buatanmu sendiri.
 - **Label lintas kategori dengan warna custom** — tandai item dari kategori berbeda dengan satu label yang sama, misalnya label untuk akun medsos, rekening bank, dan kode sekaligus. Label juga bisa ditempel ke folder.
@@ -284,7 +284,34 @@ Tampilan script/kode di kategori ini kini dilengkapi:
 
 Gunakan untuk info akses pendukung yang tidak masuk ke empat kategori lain: petunjuk pemulihan akun, lokasi penyimpanan dokumen penting, atau urutan langkah masuk ke layanan tertentu.
 
-Isi catatan kini mendukung **blok kode** dan **tabel** di dalam teks yang sama. Teks biasa di luar blok kode dan tabel tetap tampil sebagai paragraf biasa. Panduan aturan ini juga tampil di dalam editor catatan sebagai contoh singkat yang bisa disalin.
+Isi catatan kini mendukung **format teks (tebal, miring, garis bawah)**, **daftar bullet dan bernomor**, **blok kode**, dan **tabel** di dalam teks yang sama. Teks biasa di luar blok kode dan tabel tetap tampil sebagai paragraf biasa. Panduan aturan ini juga tampil di dalam editor catatan sebagai contoh singkat yang bisa disalin.
+
+#### Format teks dan daftar
+
+Apit teks dengan tanda berikut untuk memberi format — berlaku di paragraf biasa, di dalam tiap butir daftar, dan di dalam sel tabel:
+
+- **Tebal:** apit dengan dua bintang — `**teks tebal**`
+- **Miring:** apit dengan satu bintang — `*teks miring*`
+- **Garis bawah:** apit dengan dua tanda plus — `++teks bergaris bawah++`
+
+Daftar ditulis per baris:
+
+- **Poin bullet:** awali baris dengan `- ` (tanda minus lalu spasi). Baris-baris berurutan menjadi satu daftar bullet.
+- **Daftar bernomor:** awali baris dengan `1. `, `2. `, dan seterusnya. Nomor tampil dihitung otomatis berurutan dari 1, jadi angka yang ditulis tidak harus urut — menulis `1.` di semua baris pun tetap tampil 1, 2, 3.
+
+Contoh:
+
+        Belanja **bulanan** jangan sampai *terlewat*.
+        Catat ++pengeluaran besar++ hari ini juga.
+
+        - Susu dan roti
+        - Telur **satu** lusin
+
+        1. Cek saldo dulu
+        2. Bayar tagihan
+        3. Simpan struk
+
+Format teks **tidak** diterapkan di dalam blok kode — isi blok kode selalu tampil apa adanya. Baris kosong mengakhiri daftar dan memulai paragraf baru.
 
 #### Blok kode di dalam catatan
 
