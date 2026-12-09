@@ -50,7 +50,7 @@ if("serviceWorker" in navigator){
     navigator.serviceWorker.register("sw.js", { updateViaCache: "none" })
       .then(useReg)
       .catch(function(){
-        return navigator.serviceWorker.register("data:application/javascript;base64,LyogS2FtcGlsIOKAlCBzZXJ2aWNlIHdvcmtlcgogICBNZW1idWF0IEthbXBpbCBtZW1lbnVoaSBzeWFyYXQgImRhcGF0IGRpaW5zdGFsIiAoSW5zdGFsbCBhcHApIGRpIENocm9tZSBBbmRyb2lkCiAgIGRhbiBiaXNhIGRpYnVrYSBkYXJpIGlrb24gYXBsaWthc2kgd2FsYXUga29uZWtzaSBzZWRhbmcgYnVydWsuCiAgIEhhbnlhIG1lbmctY2FjaGUgZmlsZSBhcGxpa2FzaSAoaW5kZXgsIG1hbmlmZXN0LCBpa29uKSDigJQgVElEQUsgUEVSTkFIIG1lbmctY2FjaGUKICAgZGF0YSBrYW1waWw7IGRhdGEgdGV0YXAgdGVyZW5rcmlwc2kgZGkgSW5kZXhlZERCIHBlcmFuZ2thdC4KICAgdjM6IGluc3RhbGFzaSBjYWNoZSBkaXRvbGVyYW5zaSBwZXIgZmlsZSAoc2F0dSBmaWxlIGdhZ2FsIHRpZGFrIGxhZ2kgbWVuZ2dhZ2Fsa2FuCiAgIGFrdGl2YXNpIHNlcnZpY2Ugd29ya2VyKSBkYW4gbmF2aWdhc2kgamFyaW5nYW4tZHVsdSBkZW5nYW4gY2FkYW5nYW4gaW5kZXggZGFyaQogICBjYWNoZSwgYWdhciBzdGFydF91cmwgc2VsYWx1IGJpc2EgZGlidWthIHNlcnZpY2Ugd29ya2VyLiAqLwp2YXIgQ0FDSEUgPSAia2FtcGlsLWdpdGh1Yi12MTUiOwp2YXIgQVBQX0ZJTEVTID0gWwogICIuLi9pbmRleC5odG1sIiwKICAiLi9tYW5pZmVzdC53ZWJtYW5pZmVzdCIsCiAgIi4vaWNvbi0xOTIucG5nIiwKICAiLi9pY29uLTUxMi5wbmciLAogICIuL2ljb24tbWFza2FibGUtNTEyLnBuZyIsCiAgIi4vYXBwbGUtdG91Y2gtaWNvbi5wbmciCl07CnZhciBJTkRFWF9VUkwgPSBuZXcgVVJMKCIuLi9pbmRleC5odG1sIiwgc2VsZi5yZWdpc3RyYXRpb24uc2NvcGUpLmhyZWY7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImluc3RhbGwiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgLyogY2FjaGUuYWRkQWxsIGJlcnNpZmF0IGF0b21pazogU0FUVSBmaWxlIGdhZ2FsICg0MDQvcmVkaXJlY3QpIG1lbmdnYWdhbGthbgogICAgICAgICBTRUxVUlVIIGluc3RhbGFzaSBzZXJ2aWNlIHdvcmtlciDigJQgZGFuIHRhbnBhIFNXIGFrdGlmIENocm9tZSBtZW5vbGFrCiAgICAgICAgIGluc3RhbCBhcGxpa2FzaS4gS2FyZW5hIGl0dTogY29iYSBhZGRBbGwsIGxhbHUgbGVuZ2thcGkgcGVyIGZpbGUgZGVuZ2FuCiAgICAgICAgIGtlZ2FnYWxhbiBwZXIgZmlsZSBkaXRvbGVyYW5zaS4gQWt0aXZhc2kgU1cgdGlkYWsgYm9sZWggZGl2ZXRvIGNhY2hlLiAqLwogICAgICByZXR1cm4gY2FjaGUuYWRkQWxsKEFQUF9GSUxFUykuY2F0Y2goZnVuY3Rpb24gKCkgewogICAgICAgIHJldHVybiBQcm9taXNlLmFsbChBUFBfRklMRVMubWFwKGZ1bmN0aW9uICh1KSB7CiAgICAgICAgICByZXR1cm4gY2FjaGUuYWRkKHUpLmNhdGNoKGZ1bmN0aW9uICgpIHsgcmV0dXJuIG51bGw7IH0pOwogICAgICAgIH0pKTsKICAgICAgfSk7CiAgICB9KS50aGVuKGZ1bmN0aW9uICgpIHsgcmV0dXJuIHNlbGYuc2tpcFdhaXRpbmcoKTsgfSkKICApOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcigiYWN0aXZhdGUiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMua2V5cygpLnRoZW4oZnVuY3Rpb24gKGtleXMpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKGtleXMubWFwKGZ1bmN0aW9uIChrKSB7CiAgICAgICAgcmV0dXJuIGsgPT09IENBQ0hFID8gbnVsbCA6IGNhY2hlcy5kZWxldGUoayk7CiAgICAgIH0pKTsKICAgIH0pLnRoZW4oZnVuY3Rpb24gKCkgeyByZXR1cm4gc2VsZi5jbGllbnRzLmNsYWltKCk7IH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImZldGNoIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgdmFyIHJlcSA9IGV2ZW50LnJlcXVlc3Q7CiAgaWYgKHJlcS5tZXRob2QgIT09ICJHRVQiKSByZXR1cm47CiAgdmFyIHVybCA9IG5ldyBVUkwocmVxLnVybCk7CiAgaWYgKHVybC5vcmlnaW4gIT09IG5ldyBVUkwoc2VsZi5yZWdpc3RyYXRpb24uc2NvcGUpLm9yaWdpbikgcmV0dXJuOyAvLyBHb29nbGUgR1NJIC8gRHJpdmUgQVBJOiBiaWFya2FuIGtlIGphcmluZ2FuCiAgaWYgKHJlcS5tb2RlID09PSAibmF2aWdhdGUiKSB7CiAgICAvKiBOYXZpZ2FzaTogamFyaW5nYW4gZHVsdSAoaGFsYW1hbiBzZWxhbHUgdmVyc2kgdGVyYmFydSksIGNhY2hlIGluZGV4CiAgICAgICBzZWJhZ2FpIGNhZGFuZ2FuIG9mZmxpbmUg4oCUIHN0YXJ0X3VybCBoYXJ1cyBiaXNhIGRpbGF5YW5pIFNXLiAqLwogICAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICAgIGZldGNoKHJlcSkudGhlbihmdW5jdGlvbiAocmVzKSB7CiAgICAgICAgaWYgKHJlcyAmJiByZXMub2spIHsKICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsgY2FjaGUucHV0KElOREVYX1VSTCwgY29weSk7IH0pOwogICAgICAgICAgcmV0dXJuIHJlczsKICAgICAgICB9CiAgICAgICAgLyogUmVzcG9ucyBqYXJpbmdhbiB0aWRhayBPSyAoNDA0LzUwMCwgbWlzLiBoYWxhbWFuIDQwNCBHaXRIdWIpOgogICAgICAgICAgIGphbmdhbiB0ZXJ1c2thbiBoYWxhbWFuIGdhbGF0IGl0dSBrZSBqZW5kZWxhIGFwbGlrYXNpIOKAlCBsYXlhbmkKICAgICAgICAgICBpbmRleC5odG1sIGRhcmkgY2FjaGUgc2ViYWdhaSBnYW50aW55YS4gSGFueWEgYmlsYSBjYWNoZSBrb3NvbmcKICAgICAgICAgICBzYW1hIHNla2FsaSBiYXJ1bGFoIHJlc3BvbnMgamFyaW5nYW4gZGlrZW1iYWxpa2FuIGFwYSBhZGFueWEuICovCiAgICAgICAgcmV0dXJuIGNhY2hlcy5tYXRjaChJTkRFWF9VUkwsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGhpdCkgewogICAgICAgICAgcmV0dXJuIGhpdCB8fCByZXM7CiAgICAgICAgfSk7CiAgICAgIH0pLmNhdGNoKGZ1bmN0aW9uICgpIHsKICAgICAgICByZXR1cm4gY2FjaGVzLm1hdGNoKElOREVYX1VSTCwgeyBpZ25vcmVTZWFyY2g6IHRydWUgfSkudGhlbihmdW5jdGlvbiAoaGl0KSB7CiAgICAgICAgICByZXR1cm4gaGl0IHx8IG5ldyBSZXNwb25zZSgiT2ZmbGluZSIsIHsgc3RhdHVzOiA1MDMsIHN0YXR1c1RleHQ6ICJPZmZsaW5lIiB9KTsKICAgICAgICB9KTsKICAgICAgfSkKICAgICk7CiAgICByZXR1cm47CiAgfQogIGV2ZW50LnJlc3BvbmRXaXRoKAogICAgY2FjaGVzLm1hdGNoKHJlcSwgeyBpZ25vcmVTZWFyY2g6IHRydWUgfSkudGhlbihmdW5jdGlvbiAoaGl0KSB7CiAgICAgIHZhciBuZXR3b3JrID0gZmV0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgICBpZiAocmVzICYmIHJlcy5vaykgewogICAgICAgICAgdmFyIGNvcHkgPSByZXMuY2xvbmUoKTsKICAgICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjYWNoZSkgeyBjYWNoZS5wdXQocmVxLCBjb3B5KTsgfSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXM7CiAgICAgIH0pLmNhdGNoKGZ1bmN0aW9uICgpIHsKICAgICAgICByZXR1cm4gaGl0IHx8IG5ldyBSZXNwb25zZSgiIiwgeyBzdGF0dXM6IDUwNCwgc3RhdHVzVGV4dDogIkdhdGV3YXkgVGltZW91dCIgfSk7CiAgICAgIH0pOwogICAgICByZXR1cm4gaGl0IHx8IG5ldHdvcms7CiAgICB9KQogICk7Cn0pOwo=", { updateViaCache: "none" }).then(useReg);
+        return navigator.serviceWorker.register("data:application/javascript;base64,LyogS2FtcGlsIOKAlCBzZXJ2aWNlIHdvcmtlcgogICBNZW1idWF0IEthbXBpbCBtZW1lbnVoaSBzeWFyYXQgImRhcGF0IGRpaW5zdGFsIiAoSW5zdGFsbCBhcHApIGRpIENocm9tZSBBbmRyb2lkCiAgIGRhbiBiaXNhIGRpYnVrYSBkYXJpIGlrb24gYXBsaWthc2kgd2FsYXUga29uZWtzaSBzZWRhbmcgYnVydWsuCiAgIEhhbnlhIG1lbmctY2FjaGUgZmlsZSBhcGxpa2FzaSAoaW5kZXgsIG1hbmlmZXN0LCBpa29uKSDigJQgVElEQUsgUEVSTkFIIG1lbmctY2FjaGUKICAgZGF0YSBrYW1waWw7IGRhdGEgdGV0YXAgdGVyZW5rcmlwc2kgZGkgSW5kZXhlZERCIHBlcmFuZ2thdC4KICAgdjM6IGluc3RhbGFzaSBjYWNoZSBkaXRvbGVyYW5zaSBwZXIgZmlsZSAoc2F0dSBmaWxlIGdhZ2FsIHRpZGFrIGxhZ2kgbWVuZ2dhZ2Fsa2FuCiAgIGFrdGl2YXNpIHNlcnZpY2Ugd29ya2VyKSBkYW4gbmF2aWdhc2kgamFyaW5nYW4tZHVsdSBkZW5nYW4gY2FkYW5nYW4gaW5kZXggZGFyaQogICBjYWNoZSwgYWdhciBzdGFydF91cmwgc2VsYWx1IGJpc2EgZGlidWthIHNlcnZpY2Ugd29ya2VyLiAqLwp2YXIgQ0FDSEUgPSAia2FtcGlsLWdpdGh1Yi12MTYiOwp2YXIgQVBQX0ZJTEVTID0gWwogICIuLi9pbmRleC5odG1sIiwKICAiLi9tYW5pZmVzdC53ZWJtYW5pZmVzdCIsCiAgIi4vaWNvbi0xOTIucG5nIiwKICAiLi9pY29uLTUxMi5wbmciLAogICIuL2ljb24tbWFza2FibGUtNTEyLnBuZyIsCiAgIi4vYXBwbGUtdG91Y2gtaWNvbi5wbmciCl07CnZhciBJTkRFWF9VUkwgPSBuZXcgVVJMKCIuLi9pbmRleC5odG1sIiwgc2VsZi5yZWdpc3RyYXRpb24uc2NvcGUpLmhyZWY7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImluc3RhbGwiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgLyogY2FjaGUuYWRkQWxsIGJlcnNpZmF0IGF0b21pazogU0FUVSBmaWxlIGdhZ2FsICg0MDQvcmVkaXJlY3QpIG1lbmdnYWdhbGthbgogICAgICAgICBTRUxVUlVIIGluc3RhbGFzaSBzZXJ2aWNlIHdvcmtlciDigJQgZGFuIHRhbnBhIFNXIGFrdGlmIENocm9tZSBtZW5vbGFrCiAgICAgICAgIGluc3RhbCBhcGxpa2FzaS4gS2FyZW5hIGl0dTogY29iYSBhZGRBbGwsIGxhbHUgbGVuZ2thcGkgcGVyIGZpbGUgZGVuZ2FuCiAgICAgICAgIGtlZ2FnYWxhbiBwZXIgZmlsZSBkaXRvbGVyYW5zaS4gQWt0aXZhc2kgU1cgdGlkYWsgYm9sZWggZGl2ZXRvIGNhY2hlLiAqLwogICAgICByZXR1cm4gY2FjaGUuYWRkQWxsKEFQUF9GSUxFUykuY2F0Y2goZnVuY3Rpb24gKCkgewogICAgICAgIHJldHVybiBQcm9taXNlLmFsbChBUFBfRklMRVMubWFwKGZ1bmN0aW9uICh1KSB7CiAgICAgICAgICByZXR1cm4gY2FjaGUuYWRkKHUpLmNhdGNoKGZ1bmN0aW9uICgpIHsgcmV0dXJuIG51bGw7IH0pOwogICAgICAgIH0pKTsKICAgICAgfSk7CiAgICB9KS50aGVuKGZ1bmN0aW9uICgpIHsgcmV0dXJuIHNlbGYuc2tpcFdhaXRpbmcoKTsgfSkKICApOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcigiYWN0aXZhdGUiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMua2V5cygpLnRoZW4oZnVuY3Rpb24gKGtleXMpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKGtleXMubWFwKGZ1bmN0aW9uIChrKSB7CiAgICAgICAgcmV0dXJuIGsgPT09IENBQ0hFID8gbnVsbCA6IGNhY2hlcy5kZWxldGUoayk7CiAgICAgIH0pKTsKICAgIH0pLnRoZW4oZnVuY3Rpb24gKCkgeyByZXR1cm4gc2VsZi5jbGllbnRzLmNsYWltKCk7IH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImZldGNoIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgdmFyIHJlcSA9IGV2ZW50LnJlcXVlc3Q7CiAgaWYgKHJlcS5tZXRob2QgIT09ICJHRVQiKSByZXR1cm47CiAgdmFyIHVybCA9IG5ldyBVUkwocmVxLnVybCk7CiAgaWYgKHVybC5vcmlnaW4gIT09IG5ldyBVUkwoc2VsZi5yZWdpc3RyYXRpb24uc2NvcGUpLm9yaWdpbikgcmV0dXJuOyAvLyBHb29nbGUgR1NJIC8gRHJpdmUgQVBJOiBiaWFya2FuIGtlIGphcmluZ2FuCiAgaWYgKHJlcS5tb2RlID09PSAibmF2aWdhdGUiKSB7CiAgICAvKiBOYXZpZ2FzaTogamFyaW5nYW4gZHVsdSAoaGFsYW1hbiBzZWxhbHUgdmVyc2kgdGVyYmFydSksIGNhY2hlIGluZGV4CiAgICAgICBzZWJhZ2FpIGNhZGFuZ2FuIG9mZmxpbmUg4oCUIHN0YXJ0X3VybCBoYXJ1cyBiaXNhIGRpbGF5YW5pIFNXLiAqLwogICAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICAgIGZldGNoKHJlcSkudGhlbihmdW5jdGlvbiAocmVzKSB7CiAgICAgICAgaWYgKHJlcyAmJiByZXMub2spIHsKICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsgY2FjaGUucHV0KElOREVYX1VSTCwgY29weSk7IH0pOwogICAgICAgICAgcmV0dXJuIHJlczsKICAgICAgICB9CiAgICAgICAgLyogUmVzcG9ucyBqYXJpbmdhbiB0aWRhayBPSyAoNDA0LzUwMCwgbWlzLiBoYWxhbWFuIDQwNCBHaXRIdWIpOgogICAgICAgICAgIGphbmdhbiB0ZXJ1c2thbiBoYWxhbWFuIGdhbGF0IGl0dSBrZSBqZW5kZWxhIGFwbGlrYXNpIOKAlCBsYXlhbmkKICAgICAgICAgICBpbmRleC5odG1sIGRhcmkgY2FjaGUgc2ViYWdhaSBnYW50aW55YS4gSGFueWEgYmlsYSBjYWNoZSBrb3NvbmcKICAgICAgICAgICBzYW1hIHNla2FsaSBiYXJ1bGFoIHJlc3BvbnMgamFyaW5nYW4gZGlrZW1iYWxpa2FuIGFwYSBhZGFueWEuICovCiAgICAgICAgcmV0dXJuIGNhY2hlcy5tYXRjaChJTkRFWF9VUkwsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGhpdCkgewogICAgICAgICAgcmV0dXJuIGhpdCB8fCByZXM7CiAgICAgICAgfSk7CiAgICAgIH0pLmNhdGNoKGZ1bmN0aW9uICgpIHsKICAgICAgICByZXR1cm4gY2FjaGVzLm1hdGNoKElOREVYX1VSTCwgeyBpZ25vcmVTZWFyY2g6IHRydWUgfSkudGhlbihmdW5jdGlvbiAoaGl0KSB7CiAgICAgICAgICByZXR1cm4gaGl0IHx8IG5ldyBSZXNwb25zZSgiT2ZmbGluZSIsIHsgc3RhdHVzOiA1MDMsIHN0YXR1c1RleHQ6ICJPZmZsaW5lIiB9KTsKICAgICAgICB9KTsKICAgICAgfSkKICAgICk7CiAgICByZXR1cm47CiAgfQogIGV2ZW50LnJlc3BvbmRXaXRoKAogICAgY2FjaGVzLm1hdGNoKHJlcSwgeyBpZ25vcmVTZWFyY2g6IHRydWUgfSkudGhlbihmdW5jdGlvbiAoaGl0KSB7CiAgICAgIHZhciBuZXR3b3JrID0gZmV0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgICBpZiAocmVzICYmIHJlcy5vaykgewogICAgICAgICAgdmFyIGNvcHkgPSByZXMuY2xvbmUoKTsKICAgICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjYWNoZSkgeyBjYWNoZS5wdXQocmVxLCBjb3B5KTsgfSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXM7CiAgICAgIH0pLmNhdGNoKGZ1bmN0aW9uICgpIHsKICAgICAgICByZXR1cm4gaGl0IHx8IG5ldyBSZXNwb25zZSgiIiwgeyBzdGF0dXM6IDUwNCwgc3RhdHVzVGV4dDogIkdhdGV3YXkgVGltZW91dCIgfSk7CiAgICAgIH0pOwogICAgICByZXR1cm4gaGl0IHx8IG5ldHdvcms7CiAgICB9KQogICk7Cn0pOwo=", { updateViaCache: "none" }).then(useReg);
       })
       .catch(function(){ /* halaman tetap jalan tanpa SW */ });
   }
@@ -179,6 +179,43 @@ if("serviceWorker" in navigator){
   .item[draggable="true"]{cursor:grab}
   .item.dragging{opacity:.45}
   .item.selected{outline:3px solid var(--accent);outline-offset:2px}
+  /* Pilihan tampilan daftar isi: Grid / Tabel / List (List = kartu vertikal
+     seperti semula dan menjadi tampilan bawaan). Pengalihnya selalu terlihat
+     tepat di atas daftar, di luar panel accordion, agar mudah dijangkau. */
+  .viewbar{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin:.1rem 0 .9rem}
+  .viewbar .vlabel{font-size:var(--fs-sm);font-weight:800;color:var(--muted)}
+  .viewbar .seg button{display:inline-flex;align-items:center;gap:.4rem}
+  .viewbar .seg button svg{width:15px;height:15px;stroke:currentColor;flex:0 0 auto}
+  .itemgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin-bottom:.85rem}
+  @media(min-width:620px){.itemgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(min-width:860px){.itemgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  .gtile{background:var(--surface);border:2.5px solid var(--edge);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:.8rem .85rem;cursor:pointer;display:flex;flex-direction:column;gap:.35rem;min-width:0}
+  .gtile:hover{background:var(--surface2)}
+  .gtile[draggable="true"]{cursor:grab}
+  .gtile.dragging{opacity:.45}
+  .gtile.selected{outline:3px solid var(--accent);outline-offset:2px}
+  .gtile .gtop{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+  .gtile h3{margin:0;font-size:1rem;font-weight:800;line-height:1.3}
+  .gtitle,.ttitle{border:none;background:transparent;box-shadow:none;padding:0;min-height:0;text-align:left;font:inherit;font-weight:800;color:inherit;border-radius:6px;word-break:break-word}
+  .gtitle:hover,.ttitle:hover{background:transparent;text-decoration:underline}
+  .gtitle:active,.ttitle:active{transform:none;box-shadow:none}
+  .gsub{margin:0;color:var(--muted);font-size:var(--fs-sm);font-weight:600;word-break:break-word;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .gmeta{margin-top:auto;padding-top:.3rem;color:var(--muted);font-size:var(--fs-sm);font-weight:700;display:flex;flex-wrap:wrap;gap:.25rem .6rem;align-items:center}
+  .tablewrap{background:var(--surface);border:2.5px solid var(--edge);border-radius:var(--radius);box-shadow:var(--shadow);overflow-x:auto;margin-bottom:.85rem}
+  .itemtable{border-collapse:collapse;width:100%;min-width:580px}
+  .itemtable th{background:var(--sun);color:#0B2A3D;font-weight:800;text-align:left;padding:.6rem .75rem;border-bottom:2.5px solid var(--edge);white-space:nowrap}
+  .itemtable td{padding:.6rem .75rem;border-bottom:1px dashed var(--line);vertical-align:middle}
+  .itemtable tbody tr{cursor:pointer}
+  .itemtable tbody tr[draggable="true"]{cursor:grab}
+  .itemtable tbody tr.dragging{opacity:.45}
+  .itemtable tbody tr:hover{background:var(--surface2)}
+  .itemtable tbody tr.selected{background:var(--accent-soft)}
+  .itemtable tbody tr:last-child td{border-bottom:none}
+  .itemtable .tlabels{display:flex;gap:.3rem;flex-wrap:wrap;margin-top:.25rem}
+  .itemtable .tmuted{color:var(--muted);font-weight:600}
+  .itemtable .ttime{white-space:nowrap;color:var(--muted);font-weight:600;font-size:var(--fs-sm)}
+  .itemtable input[type="checkbox"]{width:1.25rem;height:1.25rem;min-height:0;accent-color:var(--accent)}
+  .itemtable th.tsel,.itemtable td.tsel{width:2.6rem;text-align:center}
   .selrow{display:flex;align-items:center;gap:.5rem;margin-bottom:.5rem;font-weight:700;font-size:var(--fs-body);cursor:pointer}
   .selrow input[type="checkbox"]{width:1.25rem;height:1.25rem;min-height:0;accent-color:var(--accent);flex:0 0 auto}
   .multirow{display:flex;gap:.4rem;align-items:center;margin-bottom:.45rem}
@@ -559,6 +596,14 @@ if("serviceWorker" in navigator){
   </div>
   </div>
   <div id="contextBar" class="ctxbar hidden"></div>
+  <div class="viewbar">
+    <span class="vlabel" id="viewLabel">Tampilan:</span>
+    <div class="seg" id="viewSeg" role="group" aria-labelledby="viewLabel">
+      <button data-view="grid" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Grid</button>
+      <button data-view="table" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M9.5 9.5v10M15.5 9.5v10"/></svg>Tabel</button>
+      <button data-view="list" type="button" class="active" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 6h12M8.5 12h12M8.5 18h12"/><circle cx="4.5" cy="6" r="1.2" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1.2" fill="currentColor" stroke="none"/></svg>List</button>
+    </div>
+  </div>
   <div id="list"></div>
 </div>
 
@@ -1013,13 +1058,14 @@ function defaultVault(){
     labels: [],
     files: [],
     tombstones: { items: {}, files: {}, folders: {}, labels: {} },
-    settings: { autoMode: "daily", lastBackupAt: 0, lastChangeAt: 0, pendingDrive: false, log: [], recoverySetAt: 0, syncEnabled: false, syncBaseVer: 0, lastSyncAt: 0, lastSyncMsg: "", lastConflict: null, sortBy: "time", sortDir: "desc" }
+    settings: { autoMode: "daily", lastBackupAt: 0, lastChangeAt: 0, pendingDrive: false, log: [], recoverySetAt: 0, syncEnabled: false, syncBaseVer: 0, lastSyncAt: 0, lastSyncMsg: "", lastConflict: null, sortBy: "time", sortDir: "desc", viewMode: "list" }
   };
 }
 function normalizeSettings(){
   if(!vault || !vault.settings) return;
   var d = defaultVault().settings, st = vault.settings;
   Object.keys(d).forEach(function(k){ if(st[k] === undefined) st[k] = d[k]; });
+  if(["grid", "table", "list"].indexOf(st.viewMode) < 0) st.viewMode = "list";
 }
 function folderById(id){
   if(!vault || !Array.isArray(vault.folders)) return null;
@@ -1591,6 +1637,32 @@ function setSortDir(dir){
   vault.settings.sortDir = dir;
   suspendChangeStamp = true;
   saveVault().then(function(){ suspendChangeStamp = false; renderSortBar(); renderList(); });
+}
+/* ================= Pilihan tampilan Grid / Tabel / List =================
+   "list" adalah tampilan bawaan (kartu vertikal seperti semula). Pilihan
+   tersimpan di brankas (settings.viewMode) seperti pilihan sortir: ikut
+   terenkripsi, terbawa backup .kampil, dan tersinkron antar perangkat. */
+function viewMode(){
+  var v = vault && vault.settings ? vault.settings.viewMode : "list";
+  return (v === "grid" || v === "table") ? v : "list";
+}
+function renderViewBar(){
+  var seg = $("viewSeg");
+  if(!seg) return;
+  var mode = viewMode();
+  Array.prototype.forEach.call(seg.querySelectorAll("button"), function(b){
+    var on = b.getAttribute("data-view") === mode;
+    b.classList.toggle("active", on);
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+}
+function setViewMode(mode){
+  if(!vault || ["grid", "table", "list"].indexOf(mode) < 0) return;
+  if(viewMode() === mode){ renderViewBar(); return; }
+  vault.settings.viewMode = mode;
+  renderViewBar(); renderList();
+  suspendChangeStamp = true;
+  saveVault().then(function(){ suspendChangeStamp = false; });
 }
 function folderCounts(){
   var counts = { all: 0, none: 0, byId: {} };
@@ -2065,6 +2137,83 @@ function attachmentsHtml(it){
   return '<div class="attachlist"><span class="attachhead">Lampiran (' + recs.length + ')</span>'
     + recs.map(function(rec){ return fileRowHtml(rec, it.id, { deletable: true }); }).join("") + '</div>';
 }
+function folderChipHtml(it){
+  var folder = it.folderId ? folderById(it.folderId) : null;
+  return folder ? '<button type="button" class="foldertag" data-act="gofolder" data-id="' + it.id + '" title="Buka folder ini">' + FOLDER_SVG + esc(folder.name) + '</button>' : '';
+}
+function labelChipsHtml(it){
+  var seen = {}, parts = [];
+  itemDirectLabelIds(it).forEach(function(lid){ var l = labelById(lid); if(l && !seen[lid]){ seen[lid] = true; parts.push({ l: l, inh: false }); } });
+  itemFolderLabelIds(it).forEach(function(lid){ var l = labelById(lid); if(l && !seen[lid]){ seen[lid] = true; parts.push({ l: l, inh: true }); } });
+  if(!parts.length) return '';
+  return ' <span class="labeltags">' + parts.map(function(p){
+    return '<button type="button" class="labeltag' + (p.inh ? " inherited" : "") + '" data-act="golabel" data-id="' + it.id + '" data-k="' + p.l.id + '" title="' + (p.inh ? "Label dari folder item ini — ketuk untuk melihat semua item berlabel ini" : "Ketuk untuk melihat semua item berlabel ini") + '" style="background:' + p.l.color + ';color:' + labelTextOn(p.l.color) + '">' + esc(p.l.name) + '</button>';
+  }).join("") + '</span>';
+}
+/* Info singkat untuk petak Grid: cukup untuk mengenali item, tanpa pernah
+   menampilkan password atau nomor rekening. */
+function itemSnippet(it){
+  var f = it.fields || {};
+  if(it.cat === "kontak"){
+    var ph = itemMultiValues(it, FIELDS.kontak[1]); if(ph.length) return ph[0];
+    var em = itemMultiValues(it, FIELDS.kontak[2]); if(em.length) return em[0];
+    return f.org || "";
+  }
+  if(it.cat === "rekening") return f.holder || f.branch || "";
+  if(it.cat === "login") return f.username || f.url || "";
+  if(it.cat === "kode") return f.lang || "Skrip";
+  if(it.cat === "catatan"){
+    var lines = String(f.body || "").split("\n");
+    for(var i = 0; i < lines.length; i++){
+      var s = lines[i].trim();
+      if(!s || /^```/.test(s) || /^\|?[\s:|-]+\|?$/.test(s)) continue;
+      s = s.replace(/^(?:[-*]|\d+\.|[a-zA-Z]\.)\s+/, "")
+        .replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\*([^*]+)\*/g, "$1")
+        .replace(/\+\+([^+]+)\+\+/g, "$1").replace(/\|/g, " ").replace(/\s+/g, " ").trim();
+      if(s) return s.length > 140 ? s.slice(0, 140) + "…" : s;
+    }
+    return "";
+  }
+  if(it.cat === "berkas"){
+    var rec = it.fileId ? fileById(it.fileId) : null;
+    if(rec) return rec.name + " · " + fileTypeLabel(rec) + " · " + fmtSize(rec.size);
+    return f.note || "";
+  }
+  return "";
+}
+function gridTileHtml(it){
+  var folder = it.folderId ? folderById(it.folderId) : null;
+  var selBox = selectMode ? '<label class="selrow"><input type="checkbox" data-sel="' + it.id + '"' + (selectedIds[it.id] ? " checked" : "") + ' /> Pilih item ini</label>' : '';
+  var snip = itemSnippet(it);
+  var att = Array.isArray(it.attachmentIds) ? it.attachmentIds.length : 0;
+  return '<article class="gtile cat-' + it.cat + (selectedIds[it.id] ? " selected" : "") + '" draggable="' + (selectMode ? "false" : "true") + '" data-itemid="' + it.id + '" data-openitem="1">'
+    + selBox
+    + '<div class="gtop"><span class="tag tag-' + it.cat + '">' + CATS[it.cat].tag + '</span>' + labelChipsHtml(it) + '</div>'
+    + '<h3>' + (selectMode ? esc(itemTitle(it)) : '<button type="button" class="gtitle" data-act="edit" data-id="' + it.id + '">' + esc(itemTitle(it)) + '</button>') + '</h3>'
+    + (snip ? '<p class="gsub">' + esc(snip) + '</p>' : '')
+    + '<div class="gmeta">'
+    + (folder ? '<span>' + esc(folder.name) + '</span>' : '')
+    + (att ? '<span>' + att + ' lampiran</span>' : '')
+    + '<span>Diubah ' + fmtTime(it.updatedAt) + '</span>'
+    + '</div></article>';
+}
+function itemTableHtml(items){
+  var head = '<div class="tablewrap"><table class="itemtable"><thead><tr>'
+    + (selectMode ? '<th class="tsel" scope="col">Pilih</th>' : '')
+    + '<th scope="col">Judul</th><th scope="col">Kategori</th><th scope="col">Folder</th><th scope="col">Terakhir diubah</th></tr></thead><tbody>';
+  var rows = items.map(function(it){
+    var folder = it.folderId ? folderById(it.folderId) : null;
+    var chips = labelChipsHtml(it);
+    return '<tr class="' + (selectedIds[it.id] ? "selected" : "") + '" draggable="' + (selectMode ? "false" : "true") + '" data-itemid="' + it.id + '" data-openitem="1">'
+      + (selectMode ? '<td class="tsel"><input type="checkbox" data-sel="' + it.id + '" aria-label="Pilih item ini"' + (selectedIds[it.id] ? " checked" : "") + ' /></td>' : '')
+      + '<td>' + (selectMode ? '<span class="ttitle">' + esc(itemTitle(it)) + '</span>' : '<button type="button" class="ttitle" data-act="edit" data-id="' + it.id + '">' + esc(itemTitle(it)) + '</button>')
+      + (chips ? '<span class="tlabels">' + chips + '</span>' : '') + '</td>'
+      + '<td><span class="tag tag-' + it.cat + '">' + CATS[it.cat].tag + '</span></td>'
+      + '<td>' + (folder ? folderChipHtml(it) : '<span class="tmuted">Tanpa folder</span>') + '</td>'
+      + '<td class="ttime">' + fmtTime(it.updatedAt) + '</td></tr>';
+  }).join("");
+  return head + rows + '</tbody></table></div>';
+}
 function renderList(){
   renderBulkBar();
   renderControlsSummary();
@@ -2102,7 +2251,10 @@ function renderList(){
     Array.prototype.forEach.call($("list").querySelectorAll("button[data-newctx]"), function(b){ b.addEventListener("click", function(){ openEditor(null); }); });
     return;
   }
-  $("list").innerHTML = items.map(function(it){
+  var mode = viewMode();
+  if(mode === "grid"){ $("list").innerHTML = '<div class="itemgrid">' + items.map(gridTileHtml).join("") + '</div>'; }
+  else if(mode === "table"){ $("list").innerHTML = itemTableHtml(items); }
+  else $("list").innerHTML = items.map(function(it){
     var defs = FIELDS[it.cat];
     var rows = defs.filter(function(f){ return f.k !== "title" && !f.code && f.k !== "body"; }).map(function(f){ return f.multi ? multiFieldRows(it, f) : fieldRow(it, f); }).join("");
     var berkasHtml = "";
@@ -2119,18 +2271,9 @@ function renderList(){
     if(it.cat === "catatan" && it.fields.body){
       codeHtml = noteBodyHtml(it);
     }
-    var folder = it.folderId ? folderById(it.folderId) : null;
     var selBox = selectMode ? '<label class="selrow"><input type="checkbox" data-sel="' + it.id + '"' + (selectedIds[it.id] ? " checked" : "") + ' /> Pilih item ini</label>' : '';
-    var folderChip = folder ? '<button type="button" class="foldertag" data-act="gofolder" data-id="' + it.id + '" title="Buka folder ini">' + FOLDER_SVG + esc(folder.name) + '</button>' : '';
-    var labelChips = (function(){
-      var seen = {}, parts = [];
-      itemDirectLabelIds(it).forEach(function(lid){ var l = labelById(lid); if(l && !seen[lid]){ seen[lid] = true; parts.push({ l: l, inh: false }); } });
-      itemFolderLabelIds(it).forEach(function(lid){ var l = labelById(lid); if(l && !seen[lid]){ seen[lid] = true; parts.push({ l: l, inh: true }); } });
-      if(!parts.length) return '';
-      return ' <span class="labeltags">' + parts.map(function(p){
-        return '<button type="button" class="labeltag' + (p.inh ? " inherited" : "") + '" data-act="golabel" data-id="' + it.id + '" data-k="' + p.l.id + '" title="' + (p.inh ? "Label dari folder item ini — ketuk untuk melihat semua item berlabel ini" : "Ketuk untuk melihat semua item berlabel ini") + '" style="background:' + p.l.color + ';color:' + labelTextOn(p.l.color) + '">' + esc(p.l.name) + '</button>';
-      }).join("") + '</span>';
-    })();
+    var folderChip = folderChipHtml(it);
+    var labelChips = labelChipsHtml(it);
     return '<article class="item cat-' + it.cat + (selectedIds[it.id] ? " selected" : "") + '" draggable="' + (selectMode ? "false" : "true") + '" data-itemid="' + it.id + '">'
       + selBox
       + '<h3><span class="tag tag-' + it.cat + '">' + CATS[it.cat].tag + '</span> ' + esc(itemTitle(it)) + ' ' + folderChip + labelChips + '</h3>'
@@ -2157,13 +2300,31 @@ function renderList(){
     cb.addEventListener("change", function(){
       var id = cb.getAttribute("data-sel");
       if(cb.checked) selectedIds[id] = true; else delete selectedIds[id];
-      var card = cb.closest ? cb.closest(".item") : null;
+      var card = cb.closest ? cb.closest(".item,.gtile,tr") : null;
       if(card) card.classList.toggle("selected", cb.checked);
       renderBulkBar();
     });
   });
+  /* Petak Grid & baris Tabel: ketuk untuk membuka item; saat mode tandai
+     aktif, ketukan menandai/melepas tanda item itu (centangnya ikut berubah). */
+  Array.prototype.forEach.call($("list").querySelectorAll("[data-openitem]"), function(el){
+    el.addEventListener("click", function(e){
+      if(e.target && e.target.closest && e.target.closest("button,input,label,a,select")) return;
+      var id = el.getAttribute("data-itemid");
+      if(selectMode){
+        if(selectedIds[id]) delete selectedIds[id]; else selectedIds[id] = true;
+        el.classList.toggle("selected", !!selectedIds[id]);
+        var cb = el.querySelector("input[data-sel]");
+        if(cb) cb.checked = !!selectedIds[id];
+        renderBulkBar();
+      } else {
+        var it = findItem(id);
+        if(it) openEditor(it);
+      }
+    });
+  });
   if(!selectMode){
-    Array.prototype.forEach.call($("list").querySelectorAll('.item[draggable="true"]'), function(card){
+    Array.prototype.forEach.call($("list").querySelectorAll('[data-itemid][draggable="true"]'), function(card){
       card.addEventListener("dragstart", function(e){
         var id = card.getAttribute("data-itemid");
         dragIds = (selectedIds[id] && Object.keys(selectedIds).length > 1) ? Object.keys(selectedIds) : [id];
@@ -2298,7 +2459,7 @@ function onFileAction(act, fid, itemId){
       });
   }
 }
-function renderAll(){ renderTabs(); renderFolders(); renderLabels(); renderSortBar(); renderList(); renderBackupStatus(); renderRecoveryBanner(); renderDrawer(); }
+function renderAll(){ renderTabs(); renderFolders(); renderLabels(); renderSortBar(); renderViewBar(); renderList(); renderBackupStatus(); renderRecoveryBanner(); renderDrawer(); }
 function renderRecoveryBanner(){
   if(!vault) return;
   $("recoveryBanner").classList.toggle("hidden", !!vault.settings.recoverySetAt);
@@ -4248,6 +4409,9 @@ Array.prototype.forEach.call($("sortBySeg").querySelectorAll("button"), function
 Array.prototype.forEach.call($("sortDirSeg").querySelectorAll("button"), function(b){
   b.addEventListener("click", function(){ setSortDir(b.getAttribute("data-sortdir")); });
 });
+Array.prototype.forEach.call($("viewSeg").querySelectorAll("button"), function(b){
+  b.addEventListener("click", function(){ setViewMode(b.getAttribute("data-view")); });
+});
 function toggleSelectMode(){
   selectMode = !selectMode;
   clearSelection();
@@ -4516,7 +4680,7 @@ if("serviceWorker" in navigator){
     navigator.serviceWorker.register("sw.js", { updateViaCache: "none" })
       .then(useReg)
       .catch(function(){
-        return navigator.serviceWorker.register("data:application/javascript;base64,LyogS2FtcGlsIOKAlCBzZXJ2aWNlIHdvcmtlcgogICBNZW1idWF0IEthbXBpbCBtZW1lbnVoaSBzeWFyYXQgImRhcGF0IGRpaW5zdGFsIiAoSW5zdGFsbCBhcHApIGRpIENocm9tZSBBbmRyb2lkCiAgIGRhbiBiaXNhIGRpYnVrYSBkYXJpIGlrb24gYXBsaWthc2kgd2FsYXUga29uZWtzaSBzZWRhbmcgYnVydWsuCiAgIEhhbnlhIG1lbmctY2FjaGUgZmlsZSBhcGxpa2FzaSAoaW5kZXgsIG1hbmlmZXN0LCBpa29uKSDigJQgVElEQUsgUEVSTkFIIG1lbmctY2FjaGUKICAgZGF0YSBrYW1waWw7IGRhdGEgdGV0YXAgdGVyZW5rcmlwc2kgZGkgSW5kZXhlZERCIHBlcmFuZ2thdC4KICAgdjM6IGluc3RhbGFzaSBjYWNoZSBkaXRvbGVyYW5zaSBwZXIgZmlsZSAoc2F0dSBmaWxlIGdhZ2FsIHRpZGFrIGxhZ2kgbWVuZ2dhZ2Fsa2FuCiAgIGFrdGl2YXNpIHNlcnZpY2Ugd29ya2VyKSBkYW4gbmF2aWdhc2kgamFyaW5nYW4tZHVsdSBkZW5nYW4gY2FkYW5nYW4gaW5kZXggZGFyaQogICBjYWNoZSwgYWdhciBzdGFydF91cmwgc2VsYWx1IGJpc2EgZGlidWthIHNlcnZpY2Ugd29ya2VyLiAqLwp2YXIgQ0FDSEUgPSAia2FtcGlsLWdpdGh1Yi12MTUiOwp2YXIgQVBQX0ZJTEVTID0gWwogICIuLi9pbmRleC5odG1sIiwKICAiLi9tYW5pZmVzdC53ZWJtYW5pZmVzdCIsCiAgIi4vaWNvbi0xOTIucG5nIiwKICAiLi9pY29uLTUxMi5wbmciLAogICIuL2ljb24tbWFza2FibGUtNTEyLnBuZyIsCiAgIi4vYXBwbGUtdG91Y2gtaWNvbi5wbmciCl07CnZhciBJTkRFWF9VUkwgPSBuZXcgVVJMKCIuLi9pbmRleC5odG1sIiwgc2VsZi5yZWdpc3RyYXRpb24uc2NvcGUpLmhyZWY7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImluc3RhbGwiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgLyogY2FjaGUuYWRkQWxsIGJlcnNpZmF0IGF0b21pazogU0FUVSBmaWxlIGdhZ2FsICg0MDQvcmVkaXJlY3QpIG1lbmdnYWdhbGthbgogICAgICAgICBTRUxVUlVIIGluc3RhbGFzaSBzZXJ2aWNlIHdvcmtlciDigJQgZGFuIHRhbnBhIFNXIGFrdGlmIENocm9tZSBtZW5vbGFrCiAgICAgICAgIGluc3RhbCBhcGxpa2FzaS4gS2FyZW5hIGl0dTogY29iYSBhZGRBbGwsIGxhbHUgbGVuZ2thcGkgcGVyIGZpbGUgZGVuZ2FuCiAgICAgICAgIGtlZ2FnYWxhbiBwZXIgZmlsZSBkaXRvbGVyYW5zaS4gQWt0aXZhc2kgU1cgdGlkYWsgYm9sZWggZGl2ZXRvIGNhY2hlLiAqLwogICAgICByZXR1cm4gY2FjaGUuYWRkQWxsKEFQUF9GSUxFUykuY2F0Y2goZnVuY3Rpb24gKCkgewogICAgICAgIHJldHVybiBQcm9taXNlLmFsbChBUFBfRklMRVMubWFwKGZ1bmN0aW9uICh1KSB7CiAgICAgICAgICByZXR1cm4gY2FjaGUuYWRkKHUpLmNhdGNoKGZ1bmN0aW9uICgpIHsgcmV0dXJuIG51bGw7IH0pOwogICAgICAgIH0pKTsKICAgICAgfSk7CiAgICB9KS50aGVuKGZ1bmN0aW9uICgpIHsgcmV0dXJuIHNlbGYuc2tpcFdhaXRpbmcoKTsgfSkKICApOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcigiYWN0aXZhdGUiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMua2V5cygpLnRoZW4oZnVuY3Rpb24gKGtleXMpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKGtleXMubWFwKGZ1bmN0aW9uIChrKSB7CiAgICAgICAgcmV0dXJuIGsgPT09IENBQ0hFID8gbnVsbCA6IGNhY2hlcy5kZWxldGUoayk7CiAgICAgIH0pKTsKICAgIH0pLnRoZW4oZnVuY3Rpb24gKCkgeyByZXR1cm4gc2VsZi5jbGllbnRzLmNsYWltKCk7IH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImZldGNoIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgdmFyIHJlcSA9IGV2ZW50LnJlcXVlc3Q7CiAgaWYgKHJlcS5tZXRob2QgIT09ICJHRVQiKSByZXR1cm47CiAgdmFyIHVybCA9IG5ldyBVUkwocmVxLnVybCk7CiAgaWYgKHVybC5vcmlnaW4gIT09IG5ldyBVUkwoc2VsZi5yZWdpc3RyYXRpb24uc2NvcGUpLm9yaWdpbikgcmV0dXJuOyAvLyBHb29nbGUgR1NJIC8gRHJpdmUgQVBJOiBiaWFya2FuIGtlIGphcmluZ2FuCiAgaWYgKHJlcS5tb2RlID09PSAibmF2aWdhdGUiKSB7CiAgICAvKiBOYXZpZ2FzaTogamFyaW5nYW4gZHVsdSAoaGFsYW1hbiBzZWxhbHUgdmVyc2kgdGVyYmFydSksIGNhY2hlIGluZGV4CiAgICAgICBzZWJhZ2FpIGNhZGFuZ2FuIG9mZmxpbmUg4oCUIHN0YXJ0X3VybCBoYXJ1cyBiaXNhIGRpbGF5YW5pIFNXLiAqLwogICAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICAgIGZldGNoKHJlcSkudGhlbihmdW5jdGlvbiAocmVzKSB7CiAgICAgICAgaWYgKHJlcyAmJiByZXMub2spIHsKICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsgY2FjaGUucHV0KElOREVYX1VSTCwgY29weSk7IH0pOwogICAgICAgICAgcmV0dXJuIHJlczsKICAgICAgICB9CiAgICAgICAgLyogUmVzcG9ucyBqYXJpbmdhbiB0aWRhayBPSyAoNDA0LzUwMCwgbWlzLiBoYWxhbWFuIDQwNCBHaXRIdWIpOgogICAgICAgICAgIGphbmdhbiB0ZXJ1c2thbiBoYWxhbWFuIGdhbGF0IGl0dSBrZSBqZW5kZWxhIGFwbGlrYXNpIOKAlCBsYXlhbmkKICAgICAgICAgICBpbmRleC5odG1sIGRhcmkgY2FjaGUgc2ViYWdhaSBnYW50aW55YS4gSGFueWEgYmlsYSBjYWNoZSBrb3NvbmcKICAgICAgICAgICBzYW1hIHNla2FsaSBiYXJ1bGFoIHJlc3BvbnMgamFyaW5nYW4gZGlrZW1iYWxpa2FuIGFwYSBhZGFueWEuICovCiAgICAgICAgcmV0dXJuIGNhY2hlcy5tYXRjaChJTkRFWF9VUkwsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGhpdCkgewogICAgICAgICAgcmV0dXJuIGhpdCB8fCByZXM7CiAgICAgICAgfSk7CiAgICAgIH0pLmNhdGNoKGZ1bmN0aW9uICgpIHsKICAgICAgICByZXR1cm4gY2FjaGVzLm1hdGNoKElOREVYX1VSTCwgeyBpZ25vcmVTZWFyY2g6IHRydWUgfSkudGhlbihmdW5jdGlvbiAoaGl0KSB7CiAgICAgICAgICByZXR1cm4gaGl0IHx8IG5ldyBSZXNwb25zZSgiT2ZmbGluZSIsIHsgc3RhdHVzOiA1MDMsIHN0YXR1c1RleHQ6ICJPZmZsaW5lIiB9KTsKICAgICAgICB9KTsKICAgICAgfSkKICAgICk7CiAgICByZXR1cm47CiAgfQogIGV2ZW50LnJlc3BvbmRXaXRoKAogICAgY2FjaGVzLm1hdGNoKHJlcSwgeyBpZ25vcmVTZWFyY2g6IHRydWUgfSkudGhlbihmdW5jdGlvbiAoaGl0KSB7CiAgICAgIHZhciBuZXR3b3JrID0gZmV0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgICBpZiAocmVzICYmIHJlcy5vaykgewogICAgICAgICAgdmFyIGNvcHkgPSByZXMuY2xvbmUoKTsKICAgICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjYWNoZSkgeyBjYWNoZS5wdXQocmVxLCBjb3B5KTsgfSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXM7CiAgICAgIH0pLmNhdGNoKGZ1bmN0aW9uICgpIHsKICAgICAgICByZXR1cm4gaGl0IHx8IG5ldyBSZXNwb25zZSgiIiwgeyBzdGF0dXM6IDUwNCwgc3RhdHVzVGV4dDogIkdhdGV3YXkgVGltZW91dCIgfSk7CiAgICAgIH0pOwogICAgICByZXR1cm4gaGl0IHx8IG5ldHdvcms7CiAgICB9KQogICk7Cn0pOwo=", { updateViaCache: "none" }).then(useReg);
+        return navigator.serviceWorker.register("data:application/javascript;base64,LyogS2FtcGlsIOKAlCBzZXJ2aWNlIHdvcmtlcgogICBNZW1idWF0IEthbXBpbCBtZW1lbnVoaSBzeWFyYXQgImRhcGF0IGRpaW5zdGFsIiAoSW5zdGFsbCBhcHApIGRpIENocm9tZSBBbmRyb2lkCiAgIGRhbiBiaXNhIGRpYnVrYSBkYXJpIGlrb24gYXBsaWthc2kgd2FsYXUga29uZWtzaSBzZWRhbmcgYnVydWsuCiAgIEhhbnlhIG1lbmctY2FjaGUgZmlsZSBhcGxpa2FzaSAoaW5kZXgsIG1hbmlmZXN0LCBpa29uKSDigJQgVElEQUsgUEVSTkFIIG1lbmctY2FjaGUKICAgZGF0YSBrYW1waWw7IGRhdGEgdGV0YXAgdGVyZW5rcmlwc2kgZGkgSW5kZXhlZERCIHBlcmFuZ2thdC4KICAgdjM6IGluc3RhbGFzaSBjYWNoZSBkaXRvbGVyYW5zaSBwZXIgZmlsZSAoc2F0dSBmaWxlIGdhZ2FsIHRpZGFrIGxhZ2kgbWVuZ2dhZ2Fsa2FuCiAgIGFrdGl2YXNpIHNlcnZpY2Ugd29ya2VyKSBkYW4gbmF2aWdhc2kgamFyaW5nYW4tZHVsdSBkZW5nYW4gY2FkYW5nYW4gaW5kZXggZGFyaQogICBjYWNoZSwgYWdhciBzdGFydF91cmwgc2VsYWx1IGJpc2EgZGlidWthIHNlcnZpY2Ugd29ya2VyLiAqLwp2YXIgQ0FDSEUgPSAia2FtcGlsLWdpdGh1Yi12MTYiOwp2YXIgQVBQX0ZJTEVTID0gWwogICIuLi9pbmRleC5odG1sIiwKICAiLi9tYW5pZmVzdC53ZWJtYW5pZmVzdCIsCiAgIi4vaWNvbi0xOTIucG5nIiwKICAiLi9pY29uLTUxMi5wbmciLAogICIuL2ljb24tbWFza2FibGUtNTEyLnBuZyIsCiAgIi4vYXBwbGUtdG91Y2gtaWNvbi5wbmciCl07CnZhciBJTkRFWF9VUkwgPSBuZXcgVVJMKCIuLi9pbmRleC5odG1sIiwgc2VsZi5yZWdpc3RyYXRpb24uc2NvcGUpLmhyZWY7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImluc3RhbGwiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsKICAgICAgLyogY2FjaGUuYWRkQWxsIGJlcnNpZmF0IGF0b21pazogU0FUVSBmaWxlIGdhZ2FsICg0MDQvcmVkaXJlY3QpIG1lbmdnYWdhbGthbgogICAgICAgICBTRUxVUlVIIGluc3RhbGFzaSBzZXJ2aWNlIHdvcmtlciDigJQgZGFuIHRhbnBhIFNXIGFrdGlmIENocm9tZSBtZW5vbGFrCiAgICAgICAgIGluc3RhbCBhcGxpa2FzaS4gS2FyZW5hIGl0dTogY29iYSBhZGRBbGwsIGxhbHUgbGVuZ2thcGkgcGVyIGZpbGUgZGVuZ2FuCiAgICAgICAgIGtlZ2FnYWxhbiBwZXIgZmlsZSBkaXRvbGVyYW5zaS4gQWt0aXZhc2kgU1cgdGlkYWsgYm9sZWggZGl2ZXRvIGNhY2hlLiAqLwogICAgICByZXR1cm4gY2FjaGUuYWRkQWxsKEFQUF9GSUxFUykuY2F0Y2goZnVuY3Rpb24gKCkgewogICAgICAgIHJldHVybiBQcm9taXNlLmFsbChBUFBfRklMRVMubWFwKGZ1bmN0aW9uICh1KSB7CiAgICAgICAgICByZXR1cm4gY2FjaGUuYWRkKHUpLmNhdGNoKGZ1bmN0aW9uICgpIHsgcmV0dXJuIG51bGw7IH0pOwogICAgICAgIH0pKTsKICAgICAgfSk7CiAgICB9KS50aGVuKGZ1bmN0aW9uICgpIHsgcmV0dXJuIHNlbGYuc2tpcFdhaXRpbmcoKTsgfSkKICApOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcigiYWN0aXZhdGUiLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMua2V5cygpLnRoZW4oZnVuY3Rpb24gKGtleXMpIHsKICAgICAgcmV0dXJuIFByb21pc2UuYWxsKGtleXMubWFwKGZ1bmN0aW9uIChrKSB7CiAgICAgICAgcmV0dXJuIGsgPT09IENBQ0hFID8gbnVsbCA6IGNhY2hlcy5kZWxldGUoayk7CiAgICAgIH0pKTsKICAgIH0pLnRoZW4oZnVuY3Rpb24gKCkgeyByZXR1cm4gc2VsZi5jbGllbnRzLmNsYWltKCk7IH0pCiAgKTsKfSk7CgpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImZldGNoIiwgZnVuY3Rpb24gKGV2ZW50KSB7CiAgdmFyIHJlcSA9IGV2ZW50LnJlcXVlc3Q7CiAgaWYgKHJlcS5tZXRob2QgIT09ICJHRVQiKSByZXR1cm47CiAgdmFyIHVybCA9IG5ldyBVUkwocmVxLnVybCk7CiAgaWYgKHVybC5vcmlnaW4gIT09IG5ldyBVUkwoc2VsZi5yZWdpc3RyYXRpb24uc2NvcGUpLm9yaWdpbikgcmV0dXJuOyAvLyBHb29nbGUgR1NJIC8gRHJpdmUgQVBJOiBiaWFya2FuIGtlIGphcmluZ2FuCiAgaWYgKHJlcS5tb2RlID09PSAibmF2aWdhdGUiKSB7CiAgICAvKiBOYXZpZ2FzaTogamFyaW5nYW4gZHVsdSAoaGFsYW1hbiBzZWxhbHUgdmVyc2kgdGVyYmFydSksIGNhY2hlIGluZGV4CiAgICAgICBzZWJhZ2FpIGNhZGFuZ2FuIG9mZmxpbmUg4oCUIHN0YXJ0X3VybCBoYXJ1cyBiaXNhIGRpbGF5YW5pIFNXLiAqLwogICAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICAgIGZldGNoKHJlcSkudGhlbihmdW5jdGlvbiAocmVzKSB7CiAgICAgICAgaWYgKHJlcyAmJiByZXMub2spIHsKICAgICAgICAgIHZhciBjb3B5ID0gcmVzLmNsb25lKCk7CiAgICAgICAgICBjYWNoZXMub3BlbihDQUNIRSkudGhlbihmdW5jdGlvbiAoY2FjaGUpIHsgY2FjaGUucHV0KElOREVYX1VSTCwgY29weSk7IH0pOwogICAgICAgICAgcmV0dXJuIHJlczsKICAgICAgICB9CiAgICAgICAgLyogUmVzcG9ucyBqYXJpbmdhbiB0aWRhayBPSyAoNDA0LzUwMCwgbWlzLiBoYWxhbWFuIDQwNCBHaXRIdWIpOgogICAgICAgICAgIGphbmdhbiB0ZXJ1c2thbiBoYWxhbWFuIGdhbGF0IGl0dSBrZSBqZW5kZWxhIGFwbGlrYXNpIOKAlCBsYXlhbmkKICAgICAgICAgICBpbmRleC5odG1sIGRhcmkgY2FjaGUgc2ViYWdhaSBnYW50aW55YS4gSGFueWEgYmlsYSBjYWNoZSBrb3NvbmcKICAgICAgICAgICBzYW1hIHNla2FsaSBiYXJ1bGFoIHJlc3BvbnMgamFyaW5nYW4gZGlrZW1iYWxpa2FuIGFwYSBhZGFueWEuICovCiAgICAgICAgcmV0dXJuIGNhY2hlcy5tYXRjaChJTkRFWF9VUkwsIHsgaWdub3JlU2VhcmNoOiB0cnVlIH0pLnRoZW4oZnVuY3Rpb24gKGhpdCkgewogICAgICAgICAgcmV0dXJuIGhpdCB8fCByZXM7CiAgICAgICAgfSk7CiAgICAgIH0pLmNhdGNoKGZ1bmN0aW9uICgpIHsKICAgICAgICByZXR1cm4gY2FjaGVzLm1hdGNoKElOREVYX1VSTCwgeyBpZ25vcmVTZWFyY2g6IHRydWUgfSkudGhlbihmdW5jdGlvbiAoaGl0KSB7CiAgICAgICAgICByZXR1cm4gaGl0IHx8IG5ldyBSZXNwb25zZSgiT2ZmbGluZSIsIHsgc3RhdHVzOiA1MDMsIHN0YXR1c1RleHQ6ICJPZmZsaW5lIiB9KTsKICAgICAgICB9KTsKICAgICAgfSkKICAgICk7CiAgICByZXR1cm47CiAgfQogIGV2ZW50LnJlc3BvbmRXaXRoKAogICAgY2FjaGVzLm1hdGNoKHJlcSwgeyBpZ25vcmVTZWFyY2g6IHRydWUgfSkudGhlbihmdW5jdGlvbiAoaGl0KSB7CiAgICAgIHZhciBuZXR3b3JrID0gZmV0Y2gocmVxKS50aGVuKGZ1bmN0aW9uIChyZXMpIHsKICAgICAgICBpZiAocmVzICYmIHJlcy5vaykgewogICAgICAgICAgdmFyIGNvcHkgPSByZXMuY2xvbmUoKTsKICAgICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjYWNoZSkgeyBjYWNoZS5wdXQocmVxLCBjb3B5KTsgfSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXM7CiAgICAgIH0pLmNhdGNoKGZ1bmN0aW9uICgpIHsKICAgICAgICByZXR1cm4gaGl0IHx8IG5ldyBSZXNwb25zZSgiIiwgeyBzdGF0dXM6IDUwNCwgc3RhdHVzVGV4dDogIkdhdGV3YXkgVGltZW91dCIgfSk7CiAgICAgIH0pOwogICAgICByZXR1cm4gaGl0IHx8IG5ldHdvcms7CiAgICB9KQogICk7Cn0pOwo=", { updateViaCache: "none" }).then(useReg);
       })
       .catch(function(){ /* halaman tetap jalan tanpa SW */ });
   }
@@ -4645,6 +4809,43 @@ if("serviceWorker" in navigator){
   .item[draggable="true"]{cursor:grab}
   .item.dragging{opacity:.45}
   .item.selected{outline:3px solid var(--accent);outline-offset:2px}
+  /* Pilihan tampilan daftar isi: Grid / Tabel / List (List = kartu vertikal
+     seperti semula dan menjadi tampilan bawaan). Pengalihnya selalu terlihat
+     tepat di atas daftar, di luar panel accordion, agar mudah dijangkau. */
+  .viewbar{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin:.1rem 0 .9rem}
+  .viewbar .vlabel{font-size:var(--fs-sm);font-weight:800;color:var(--muted)}
+  .viewbar .seg button{display:inline-flex;align-items:center;gap:.4rem}
+  .viewbar .seg button svg{width:15px;height:15px;stroke:currentColor;flex:0 0 auto}
+  .itemgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin-bottom:.85rem}
+  @media(min-width:620px){.itemgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(min-width:860px){.itemgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  .gtile{background:var(--surface);border:2.5px solid var(--edge);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:.8rem .85rem;cursor:pointer;display:flex;flex-direction:column;gap:.35rem;min-width:0}
+  .gtile:hover{background:var(--surface2)}
+  .gtile[draggable="true"]{cursor:grab}
+  .gtile.dragging{opacity:.45}
+  .gtile.selected{outline:3px solid var(--accent);outline-offset:2px}
+  .gtile .gtop{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+  .gtile h3{margin:0;font-size:1rem;font-weight:800;line-height:1.3}
+  .gtitle,.ttitle{border:none;background:transparent;box-shadow:none;padding:0;min-height:0;text-align:left;font:inherit;font-weight:800;color:inherit;border-radius:6px;word-break:break-word}
+  .gtitle:hover,.ttitle:hover{background:transparent;text-decoration:underline}
+  .gtitle:active,.ttitle:active{transform:none;box-shadow:none}
+  .gsub{margin:0;color:var(--muted);font-size:var(--fs-sm);font-weight:600;word-break:break-word;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .gmeta{margin-top:auto;padding-top:.3rem;color:var(--muted);font-size:var(--fs-sm);font-weight:700;display:flex;flex-wrap:wrap;gap:.25rem .6rem;align-items:center}
+  .tablewrap{background:var(--surface);border:2.5px solid var(--edge);border-radius:var(--radius);box-shadow:var(--shadow);overflow-x:auto;margin-bottom:.85rem}
+  .itemtable{border-collapse:collapse;width:100%;min-width:580px}
+  .itemtable th{background:var(--sun);color:#0B2A3D;font-weight:800;text-align:left;padding:.6rem .75rem;border-bottom:2.5px solid var(--edge);white-space:nowrap}
+  .itemtable td{padding:.6rem .75rem;border-bottom:1px dashed var(--line);vertical-align:middle}
+  .itemtable tbody tr{cursor:pointer}
+  .itemtable tbody tr[draggable="true"]{cursor:grab}
+  .itemtable tbody tr.dragging{opacity:.45}
+  .itemtable tbody tr:hover{background:var(--surface2)}
+  .itemtable tbody tr.selected{background:var(--accent-soft)}
+  .itemtable tbody tr:last-child td{border-bottom:none}
+  .itemtable .tlabels{display:flex;gap:.3rem;flex-wrap:wrap;margin-top:.25rem}
+  .itemtable .tmuted{color:var(--muted);font-weight:600}
+  .itemtable .ttime{white-space:nowrap;color:var(--muted);font-weight:600;font-size:var(--fs-sm)}
+  .itemtable input[type="checkbox"]{width:1.25rem;height:1.25rem;min-height:0;accent-color:var(--accent)}
+  .itemtable th.tsel,.itemtable td.tsel{width:2.6rem;text-align:center}
   .selrow{display:flex;align-items:center;gap:.5rem;margin-bottom:.5rem;font-weight:700;font-size:var(--fs-body);cursor:pointer}
   .selrow input[type="checkbox"]{width:1.25rem;height:1.25rem;min-height:0;accent-color:var(--accent);flex:0 0 auto}
   .multirow{display:flex;gap:.4rem;align-items:center;margin-bottom:.45rem}
@@ -5025,6 +5226,14 @@ if("serviceWorker" in navigator){
   </div>
   </div>
   <div id="contextBar" class="ctxbar hidden"></div>
+  <div class="viewbar">
+    <span class="vlabel" id="viewLabel">Tampilan:</span>
+    <div class="seg" id="viewSeg" role="group" aria-labelledby="viewLabel">
+      <button data-view="grid" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Grid</button>
+      <button data-view="table" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M9.5 9.5v10M15.5 9.5v10"/></svg>Tabel</button>
+      <button data-view="list" type="button" class="active" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 6h12M8.5 12h12M8.5 18h12"/><circle cx="4.5" cy="6" r="1.2" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1.2" fill="currentColor" stroke="none"/></svg>List</button>
+    </div>
+  </div>
   <div id="list"></div>
 </div>
 
@@ -5479,13 +5688,14 @@ function defaultVault(){
     labels: [],
     files: [],
     tombstones: { items: {}, files: {}, folders: {}, labels: {} },
-    settings: { autoMode: "daily", lastBackupAt: 0, lastChangeAt: 0, pendingDrive: false, log: [], recoverySetAt: 0, syncEnabled: false, syncBaseVer: 0, lastSyncAt: 0, lastSyncMsg: "", lastConflict: null, sortBy: "time", sortDir: "desc" }
+    settings: { autoMode: "daily", lastBackupAt: 0, lastChangeAt: 0, pendingDrive: false, log: [], recoverySetAt: 0, syncEnabled: false, syncBaseVer: 0, lastSyncAt: 0, lastSyncMsg: "", lastConflict: null, sortBy: "time", sortDir: "desc", viewMode: "list" }
   };
 }
 function normalizeSettings(){
   if(!vault || !vault.settings) return;
   var d = defaultVault().settings, st = vault.settings;
   Object.keys(d).forEach(function(k){ if(st[k] === undefined) st[k] = d[k]; });
+  if(["grid", "table", "list"].indexOf(st.viewMode) < 0) st.viewMode = "list";
 }
 function folderById(id){
   if(!vault || !Array.isArray(vault.folders)) return null;
@@ -6058,6 +6268,32 @@ function setSortDir(dir){
   suspendChangeStamp = true;
   saveVault().then(function(){ suspendChangeStamp = false; renderSortBar(); renderList(); });
 }
+/* ================= Pilihan tampilan Grid / Tabel / List =================
+   "list" adalah tampilan bawaan (kartu vertikal seperti semula). Pilihan
+   tersimpan di brankas (settings.viewMode) seperti pilihan sortir: ikut
+   terenkripsi, terbawa backup .kampil, dan tersinkron antar perangkat. */
+function viewMode(){
+  var v = vault && vault.settings ? vault.settings.viewMode : "list";
+  return (v === "grid" || v === "table") ? v : "list";
+}
+function renderViewBar(){
+  var seg = $("viewSeg");
+  if(!seg) return;
+  var mode = viewMode();
+  Array.prototype.forEach.call(seg.querySelectorAll("button"), function(b){
+    var on = b.getAttribute("data-view") === mode;
+    b.classList.toggle("active", on);
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+}
+function setViewMode(mode){
+  if(!vault || ["grid", "table", "list"].indexOf(mode) < 0) return;
+  if(viewMode() === mode){ renderViewBar(); return; }
+  vault.settings.viewMode = mode;
+  renderViewBar(); renderList();
+  suspendChangeStamp = true;
+  saveVault().then(function(){ suspendChangeStamp = false; });
+}
 function folderCounts(){
   var counts = { all: 0, none: 0, byId: {} };
   vault.items.forEach(function(it){
@@ -6531,6 +6767,83 @@ function attachmentsHtml(it){
   return '<div class="attachlist"><span class="attachhead">Lampiran (' + recs.length + ')</span>'
     + recs.map(function(rec){ return fileRowHtml(rec, it.id, { deletable: true }); }).join("") + '</div>';
 }
+function folderChipHtml(it){
+  var folder = it.folderId ? folderById(it.folderId) : null;
+  return folder ? '<button type="button" class="foldertag" data-act="gofolder" data-id="' + it.id + '" title="Buka folder ini">' + FOLDER_SVG + esc(folder.name) + '</button>' : '';
+}
+function labelChipsHtml(it){
+  var seen = {}, parts = [];
+  itemDirectLabelIds(it).forEach(function(lid){ var l = labelById(lid); if(l && !seen[lid]){ seen[lid] = true; parts.push({ l: l, inh: false }); } });
+  itemFolderLabelIds(it).forEach(function(lid){ var l = labelById(lid); if(l && !seen[lid]){ seen[lid] = true; parts.push({ l: l, inh: true }); } });
+  if(!parts.length) return '';
+  return ' <span class="labeltags">' + parts.map(function(p){
+    return '<button type="button" class="labeltag' + (p.inh ? " inherited" : "") + '" data-act="golabel" data-id="' + it.id + '" data-k="' + p.l.id + '" title="' + (p.inh ? "Label dari folder item ini — ketuk untuk melihat semua item berlabel ini" : "Ketuk untuk melihat semua item berlabel ini") + '" style="background:' + p.l.color + ';color:' + labelTextOn(p.l.color) + '">' + esc(p.l.name) + '</button>';
+  }).join("") + '</span>';
+}
+/* Info singkat untuk petak Grid: cukup untuk mengenali item, tanpa pernah
+   menampilkan password atau nomor rekening. */
+function itemSnippet(it){
+  var f = it.fields || {};
+  if(it.cat === "kontak"){
+    var ph = itemMultiValues(it, FIELDS.kontak[1]); if(ph.length) return ph[0];
+    var em = itemMultiValues(it, FIELDS.kontak[2]); if(em.length) return em[0];
+    return f.org || "";
+  }
+  if(it.cat === "rekening") return f.holder || f.branch || "";
+  if(it.cat === "login") return f.username || f.url || "";
+  if(it.cat === "kode") return f.lang || "Skrip";
+  if(it.cat === "catatan"){
+    var lines = String(f.body || "").split("\n");
+    for(var i = 0; i < lines.length; i++){
+      var s = lines[i].trim();
+      if(!s || /^```/.test(s) || /^\|?[\s:|-]+\|?$/.test(s)) continue;
+      s = s.replace(/^(?:[-*]|\d+\.|[a-zA-Z]\.)\s+/, "")
+        .replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\*([^*]+)\*/g, "$1")
+        .replace(/\+\+([^+]+)\+\+/g, "$1").replace(/\|/g, " ").replace(/\s+/g, " ").trim();
+      if(s) return s.length > 140 ? s.slice(0, 140) + "…" : s;
+    }
+    return "";
+  }
+  if(it.cat === "berkas"){
+    var rec = it.fileId ? fileById(it.fileId) : null;
+    if(rec) return rec.name + " · " + fileTypeLabel(rec) + " · " + fmtSize(rec.size);
+    return f.note || "";
+  }
+  return "";
+}
+function gridTileHtml(it){
+  var folder = it.folderId ? folderById(it.folderId) : null;
+  var selBox = selectMode ? '<label class="selrow"><input type="checkbox" data-sel="' + it.id + '"' + (selectedIds[it.id] ? " checked" : "") + ' /> Pilih item ini</label>' : '';
+  var snip = itemSnippet(it);
+  var att = Array.isArray(it.attachmentIds) ? it.attachmentIds.length : 0;
+  return '<article class="gtile cat-' + it.cat + (selectedIds[it.id] ? " selected" : "") + '" draggable="' + (selectMode ? "false" : "true") + '" data-itemid="' + it.id + '" data-openitem="1">'
+    + selBox
+    + '<div class="gtop"><span class="tag tag-' + it.cat + '">' + CATS[it.cat].tag + '</span>' + labelChipsHtml(it) + '</div>'
+    + '<h3>' + (selectMode ? esc(itemTitle(it)) : '<button type="button" class="gtitle" data-act="edit" data-id="' + it.id + '">' + esc(itemTitle(it)) + '</button>') + '</h3>'
+    + (snip ? '<p class="gsub">' + esc(snip) + '</p>' : '')
+    + '<div class="gmeta">'
+    + (folder ? '<span>' + esc(folder.name) + '</span>' : '')
+    + (att ? '<span>' + att + ' lampiran</span>' : '')
+    + '<span>Diubah ' + fmtTime(it.updatedAt) + '</span>'
+    + '</div></article>';
+}
+function itemTableHtml(items){
+  var head = '<div class="tablewrap"><table class="itemtable"><thead><tr>'
+    + (selectMode ? '<th class="tsel" scope="col">Pilih</th>' : '')
+    + '<th scope="col">Judul</th><th scope="col">Kategori</th><th scope="col">Folder</th><th scope="col">Terakhir diubah</th></tr></thead><tbody>';
+  var rows = items.map(function(it){
+    var folder = it.folderId ? folderById(it.folderId) : null;
+    var chips = labelChipsHtml(it);
+    return '<tr class="' + (selectedIds[it.id] ? "selected" : "") + '" draggable="' + (selectMode ? "false" : "true") + '" data-itemid="' + it.id + '" data-openitem="1">'
+      + (selectMode ? '<td class="tsel"><input type="checkbox" data-sel="' + it.id + '" aria-label="Pilih item ini"' + (selectedIds[it.id] ? " checked" : "") + ' /></td>' : '')
+      + '<td>' + (selectMode ? '<span class="ttitle">' + esc(itemTitle(it)) + '</span>' : '<button type="button" class="ttitle" data-act="edit" data-id="' + it.id + '">' + esc(itemTitle(it)) + '</button>')
+      + (chips ? '<span class="tlabels">' + chips + '</span>' : '') + '</td>'
+      + '<td><span class="tag tag-' + it.cat + '">' + CATS[it.cat].tag + '</span></td>'
+      + '<td>' + (folder ? folderChipHtml(it) : '<span class="tmuted">Tanpa folder</span>') + '</td>'
+      + '<td class="ttime">' + fmtTime(it.updatedAt) + '</td></tr>';
+  }).join("");
+  return head + rows + '</tbody></table></div>';
+}
 function renderList(){
   renderBulkBar();
   renderControlsSummary();
@@ -6568,7 +6881,10 @@ function renderList(){
     Array.prototype.forEach.call($("list").querySelectorAll("button[data-newctx]"), function(b){ b.addEventListener("click", function(){ openEditor(null); }); });
     return;
   }
-  $("list").innerHTML = items.map(function(it){
+  var mode = viewMode();
+  if(mode === "grid"){ $("list").innerHTML = '<div class="itemgrid">' + items.map(gridTileHtml).join("") + '</div>'; }
+  else if(mode === "table"){ $("list").innerHTML = itemTableHtml(items); }
+  else $("list").innerHTML = items.map(function(it){
     var defs = FIELDS[it.cat];
     var rows = defs.filter(function(f){ return f.k !== "title" && !f.code && f.k !== "body"; }).map(function(f){ return f.multi ? multiFieldRows(it, f) : fieldRow(it, f); }).join("");
     var berkasHtml = "";
@@ -6585,18 +6901,9 @@ function renderList(){
     if(it.cat === "catatan" && it.fields.body){
       codeHtml = noteBodyHtml(it);
     }
-    var folder = it.folderId ? folderById(it.folderId) : null;
     var selBox = selectMode ? '<label class="selrow"><input type="checkbox" data-sel="' + it.id + '"' + (selectedIds[it.id] ? " checked" : "") + ' /> Pilih item ini</label>' : '';
-    var folderChip = folder ? '<button type="button" class="foldertag" data-act="gofolder" data-id="' + it.id + '" title="Buka folder ini">' + FOLDER_SVG + esc(folder.name) + '</button>' : '';
-    var labelChips = (function(){
-      var seen = {}, parts = [];
-      itemDirectLabelIds(it).forEach(function(lid){ var l = labelById(lid); if(l && !seen[lid]){ seen[lid] = true; parts.push({ l: l, inh: false }); } });
-      itemFolderLabelIds(it).forEach(function(lid){ var l = labelById(lid); if(l && !seen[lid]){ seen[lid] = true; parts.push({ l: l, inh: true }); } });
-      if(!parts.length) return '';
-      return ' <span class="labeltags">' + parts.map(function(p){
-        return '<button type="button" class="labeltag' + (p.inh ? " inherited" : "") + '" data-act="golabel" data-id="' + it.id + '" data-k="' + p.l.id + '" title="' + (p.inh ? "Label dari folder item ini — ketuk untuk melihat semua item berlabel ini" : "Ketuk untuk melihat semua item berlabel ini") + '" style="background:' + p.l.color + ';color:' + labelTextOn(p.l.color) + '">' + esc(p.l.name) + '</button>';
-      }).join("") + '</span>';
-    })();
+    var folderChip = folderChipHtml(it);
+    var labelChips = labelChipsHtml(it);
     return '<article class="item cat-' + it.cat + (selectedIds[it.id] ? " selected" : "") + '" draggable="' + (selectMode ? "false" : "true") + '" data-itemid="' + it.id + '">'
       + selBox
       + '<h3><span class="tag tag-' + it.cat + '">' + CATS[it.cat].tag + '</span> ' + esc(itemTitle(it)) + ' ' + folderChip + labelChips + '</h3>'
@@ -6623,13 +6930,31 @@ function renderList(){
     cb.addEventListener("change", function(){
       var id = cb.getAttribute("data-sel");
       if(cb.checked) selectedIds[id] = true; else delete selectedIds[id];
-      var card = cb.closest ? cb.closest(".item") : null;
+      var card = cb.closest ? cb.closest(".item,.gtile,tr") : null;
       if(card) card.classList.toggle("selected", cb.checked);
       renderBulkBar();
     });
   });
+  /* Petak Grid & baris Tabel: ketuk untuk membuka item; saat mode tandai
+     aktif, ketukan menandai/melepas tanda item itu (centangnya ikut berubah). */
+  Array.prototype.forEach.call($("list").querySelectorAll("[data-openitem]"), function(el){
+    el.addEventListener("click", function(e){
+      if(e.target && e.target.closest && e.target.closest("button,input,label,a,select")) return;
+      var id = el.getAttribute("data-itemid");
+      if(selectMode){
+        if(selectedIds[id]) delete selectedIds[id]; else selectedIds[id] = true;
+        el.classList.toggle("selected", !!selectedIds[id]);
+        var cb = el.querySelector("input[data-sel]");
+        if(cb) cb.checked = !!selectedIds[id];
+        renderBulkBar();
+      } else {
+        var it = findItem(id);
+        if(it) openEditor(it);
+      }
+    });
+  });
   if(!selectMode){
-    Array.prototype.forEach.call($("list").querySelectorAll('.item[draggable="true"]'), function(card){
+    Array.prototype.forEach.call($("list").querySelectorAll('[data-itemid][draggable="true"]'), function(card){
       card.addEventListener("dragstart", function(e){
         var id = card.getAttribute("data-itemid");
         dragIds = (selectedIds[id] && Object.keys(selectedIds).length > 1) ? Object.keys(selectedIds) : [id];
@@ -6764,7 +7089,7 @@ function onFileAction(act, fid, itemId){
       });
   }
 }
-function renderAll(){ renderTabs(); renderFolders(); renderLabels(); renderSortBar(); renderList(); renderBackupStatus(); renderRecoveryBanner(); renderDrawer(); }
+function renderAll(){ renderTabs(); renderFolders(); renderLabels(); renderSortBar(); renderViewBar(); renderList(); renderBackupStatus(); renderRecoveryBanner(); renderDrawer(); }
 function renderRecoveryBanner(){
   if(!vault) return;
   $("recoveryBanner").classList.toggle("hidden", !!vault.settings.recoverySetAt);
@@ -8714,6 +9039,9 @@ Array.prototype.forEach.call($("sortBySeg").querySelectorAll("button"), function
 Array.prototype.forEach.call($("sortDirSeg").querySelectorAll("button"), function(b){
   b.addEventListener("click", function(){ setSortDir(b.getAttribute("data-sortdir")); });
 });
+Array.prototype.forEach.call($("viewSeg").querySelectorAll("button"), function(b){
+  b.addEventListener("click", function(){ setViewMode(b.getAttribute("data-view")); });
+});
 function toggleSelectMode(){
   selectMode = !selectMode;
   clearSelection();
@@ -8942,7 +9270,7 @@ refreshLockScreen();
    v3: instalasi cache ditoleransi per file (satu file gagal tidak lagi
    menggagalkan aktivasi service worker) dan navigasi jaringan-dulu dengan
    cadangan index dari cache, agar start_url selalu bisa dibuka SW. */
-var CACHE = "kampil-github-v15";
+var CACHE = "kampil-github-v16";
 var APP_FILES = [
   "./",
   "index.html",
@@ -9044,6 +9372,7 @@ Nama folder backup di Google Drive juga bernama **Kampil** dan selalu privat.
 - **Folder di dalam kategori:** kelompokkan isi tiap kategori ke folder buatanmu sendiri (mis. Akun Login → Sosmed, Kerja, Bank). Satu item masuk ke satu folder; folder bisa dibuat, diubah namanya, dan dihapus — menghapus folder tidak menghapus isinya, item hanya keluar menjadi Tanpa folder. Pindahkan isi dengan menyeret kartu item ke chip folder (drag & drop), atau tandai beberapa item sekaligus lalu pilih **Tambahkan ke folder**. Chip folder di atas daftar (Semua / Tanpa folder / nama folder) menyaring tampilan — cara lengkapnya di bagian Folder dan sortir di bawah.
 - **Label lintas kategori dengan warna custom:** tandai item dari kategori berbeda-beda dengan label yang sama (mis. satu label berisi akun login media sosial, rekening bank, dan kode sekaligus). Satu item bisa punya beberapa label, dan label juga bisa menandai folder. Warna label bebas dipilih, termasuk warna custom. Cara lengkapnya di bagian Label (lintas kategori) di bawah.
 - **Sortir daftar:** urutkan isi berdasarkan **Judul** (A → Z atau Z → A) atau **Waktu diubah** (Terbaru → terlama atau Terlama → terbaru) lewat baris Urutkan di atas daftar. Tombol arah membalik urutannya, dan pilihan sortir tersimpan di brankas.
+- **Pilihan tampilan Grid / Tabel / List:** daftar isi bisa ditampilkan sebagai petak kartu ringkas (**Grid**, 2 kolom di HP dan lebih banyak di layar lebar), tabel sungguhan (**Tabel**, kolom Judul, Kategori, Folder, dan Terakhir diubah — di HP bisa digulir ke samping), atau kartu vertikal seperti semula (**List**, tampilan bawaan). Ketuk petak atau baris untuk membuka item; pilihan tampilan tersimpan di brankas dan ikut tersinkron antar perangkat, seperti pilihan sortir. Cara lengkapnya di bagian Folder, sortir, dan tampilan di bawah.
 - **Panel Folder, Label & Urutkan jadi accordion:** panel di laman utama tertutup secara bawaan dan hanya dibuka saat perlu menyaring atau mengurutkan, supaya laman utama lega. Kepala panel tetap menampilkan ringkasan saringan dan urutan yang sedang aktif.
 - **Tombol + mengambang ala Drive:** mengetuk tombol **+ Tambah isi** di kanan bawah mengembangkan menu pilihan — **Tambah isi**, **Tandai beberapa** (akses cepat ke mode tandai), **Folder baru**, dan **Label baru** — dengan latar redup dan tombol berubah menjadi **X** untuk menutup.
 - **Kelola isi folder / label (panel centang):** dari tampilan folder atau label, ketuk **Kelola isi** untuk membuka panel berisi daftar judul item beserta info kategorinya (untuk label: daftar item dan folder). Centang untuk menambahkan, lepas centang untuk mengeluarkan/melepas — perubahan langsung tersimpan dan item tidak pernah terhapus.
@@ -9150,7 +9479,7 @@ iOS tidak memakai tombol Instal dari manifest seperti Android. Buka alamat `gith
 2. Buat master password, simpan kode pemulihan di kertas di luar HP (lihat bagian Kode pemulihan), lalu mulai isi lewat tombol **+ Tambah isi**.
 3. Pilih kategori, isi kolomnya, dan simpan. Ulangi untuk kontak, rekening, akun login, kode, catatan, dan berkasmu.
 
-## Folder dan sortir
+## Folder, sortir, dan tampilan
 
 ### Folder
 
@@ -9174,6 +9503,14 @@ iOS tidak memakai tombol Instal dari manifest seperti Android. Buka alamat `gith
   - **Waktu diubah** — menurut waktu item terakhir diubah: **Terbaru → terlama** atau **Terlama → terbaru**.
 - Ketuk tombol arah di sebelah pilihan sortir untuk **membalik urutannya** (dari atas ke bawah atau sebaliknya) tanpa mengganti dasar sortirnya.
 - Pilihan sortir (dasar + arah) **tersimpan di brankas**, jadi tetap dipakai saat Kampil dibuka lagi, dan berlaku di semua tampilan kategori dan folder.
+
+### Tampilan Grid, Tabel & List
+
+- Di atas daftar isi ada pengalih **Tampilan: Grid / Tabel / List**. **List** adalah tampilan bawaan — kartu vertikal satu per item seperti semula, jadi tidak ada yang berubah sebelum kamu memilih tampilan lain.
+- **Grid** menampilkan isi sebagai petak kartu ringkas: 2 kolom di HP, lebih banyak kolom di layar lebar. Tiap petak berisi judul, kategori, info singkat (mis. username, nama pemilik rekening, atau cuplikan catatan — password dan nomor rekening tidak ditampilkan di petak), folder, jumlah lampiran, dan waktu terakhir diubah. Ketuk petak untuk membuka itemnya.
+- **Tabel** menampilkan isi sebagai tabel sungguhan dengan kolom **Judul**, **Kategori**, **Folder**, dan **Terakhir diubah**. Di HP tabel bisa digulir ke samping. Ketuk baris untuk membuka itemnya.
+- Ketiga tampilan bekerja sama dengan folder, label, sortir, dan pencarian. Mode **Tandai beberapa** juga tetap bisa dipakai di semua tampilan: centang itemnya (atau ketuk petak/barisnya saat mode tandai aktif), lalu pakai bilah tandai seperti biasa. Menyeret item ke chip folder juga tetap bisa dari Grid dan Tabel.
+- Pilihan tampilan **tersimpan di brankas** dan ikut tersinkron antar perangkat, sama seperti pilihan sortir — perangkat lain yang membuka brankas yang sama akan memakai tampilan yang terakhir dipilih.
 
 ## Label (lintas kategori)
 
@@ -9730,7 +10067,7 @@ Kampil dibuat untuk pemakaian pribadi menyimpan info akses milik sendiri. Simpan
    v3: instalasi cache ditoleransi per file (satu file gagal tidak lagi
    menggagalkan aktivasi service worker) dan navigasi jaringan-dulu dengan
    cadangan index dari cache, agar start_url selalu bisa dibuka SW. */
-var CACHE = "kampil-github-v15";
+var CACHE = "kampil-github-v16";
 var APP_FILES = [
   "./",
   "index.html",
@@ -9832,6 +10169,7 @@ Nama folder backup di Google Drive juga bernama **Kampil** dan selalu privat.
 - **Folder di dalam kategori:** kelompokkan isi tiap kategori ke folder buatanmu sendiri (mis. Akun Login → Sosmed, Kerja, Bank). Satu item masuk ke satu folder; folder bisa dibuat, diubah namanya, dan dihapus — menghapus folder tidak menghapus isinya, item hanya keluar menjadi Tanpa folder. Pindahkan isi dengan menyeret kartu item ke chip folder (drag & drop), atau tandai beberapa item sekaligus lalu pilih **Tambahkan ke folder**. Chip folder di atas daftar (Semua / Tanpa folder / nama folder) menyaring tampilan — cara lengkapnya di bagian Folder dan sortir di bawah.
 - **Label lintas kategori dengan warna custom:** tandai item dari kategori berbeda-beda dengan label yang sama (mis. satu label berisi akun login media sosial, rekening bank, dan kode sekaligus). Satu item bisa punya beberapa label, dan label juga bisa menandai folder. Warna label bebas dipilih, termasuk warna custom. Cara lengkapnya di bagian Label (lintas kategori) di bawah.
 - **Sortir daftar:** urutkan isi berdasarkan **Judul** (A → Z atau Z → A) atau **Waktu diubah** (Terbaru → terlama atau Terlama → terbaru) lewat baris Urutkan di atas daftar. Tombol arah membalik urutannya, dan pilihan sortir tersimpan di brankas.
+- **Pilihan tampilan Grid / Tabel / List:** daftar isi bisa ditampilkan sebagai petak kartu ringkas (**Grid**, 2 kolom di HP dan lebih banyak di layar lebar), tabel sungguhan (**Tabel**, kolom Judul, Kategori, Folder, dan Terakhir diubah — di HP bisa digulir ke samping), atau kartu vertikal seperti semula (**List**, tampilan bawaan). Ketuk petak atau baris untuk membuka item; pilihan tampilan tersimpan di brankas dan ikut tersinkron antar perangkat, seperti pilihan sortir. Cara lengkapnya di bagian Folder, sortir, dan tampilan di bawah.
 - **Panel Folder, Label & Urutkan jadi accordion:** panel di laman utama tertutup secara bawaan dan hanya dibuka saat perlu menyaring atau mengurutkan, supaya laman utama lega. Kepala panel tetap menampilkan ringkasan saringan dan urutan yang sedang aktif.
 - **Tombol + mengambang ala Drive:** mengetuk tombol **+ Tambah isi** di kanan bawah mengembangkan menu pilihan — **Tambah isi**, **Tandai beberapa** (akses cepat ke mode tandai), **Folder baru**, dan **Label baru** — dengan latar redup dan tombol berubah menjadi **X** untuk menutup.
 - **Kelola isi folder / label (panel centang):** dari tampilan folder atau label, ketuk **Kelola isi** untuk membuka panel berisi daftar judul item beserta info kategorinya (untuk label: daftar item dan folder). Centang untuk menambahkan, lepas centang untuk mengeluarkan/melepas — perubahan langsung tersimpan dan item tidak pernah terhapus.
@@ -9938,7 +10276,7 @@ iOS tidak memakai tombol Instal dari manifest seperti Android. Buka alamat `gith
 2. Buat master password, simpan kode pemulihan di kertas di luar HP (lihat bagian Kode pemulihan), lalu mulai isi lewat tombol **+ Tambah isi**.
 3. Pilih kategori, isi kolomnya, dan simpan. Ulangi untuk kontak, rekening, akun login, kode, catatan, dan berkasmu.
 
-## Folder dan sortir
+## Folder, sortir, dan tampilan
 
 ### Folder
 
@@ -9962,6 +10300,14 @@ iOS tidak memakai tombol Instal dari manifest seperti Android. Buka alamat `gith
   - **Waktu diubah** — menurut waktu item terakhir diubah: **Terbaru → terlama** atau **Terlama → terbaru**.
 - Ketuk tombol arah di sebelah pilihan sortir untuk **membalik urutannya** (dari atas ke bawah atau sebaliknya) tanpa mengganti dasar sortirnya.
 - Pilihan sortir (dasar + arah) **tersimpan di brankas**, jadi tetap dipakai saat Kampil dibuka lagi, dan berlaku di semua tampilan kategori dan folder.
+
+### Tampilan Grid, Tabel & List
+
+- Di atas daftar isi ada pengalih **Tampilan: Grid / Tabel / List**. **List** adalah tampilan bawaan — kartu vertikal satu per item seperti semula, jadi tidak ada yang berubah sebelum kamu memilih tampilan lain.
+- **Grid** menampilkan isi sebagai petak kartu ringkas: 2 kolom di HP, lebih banyak kolom di layar lebar. Tiap petak berisi judul, kategori, info singkat (mis. username, nama pemilik rekening, atau cuplikan catatan — password dan nomor rekening tidak ditampilkan di petak), folder, jumlah lampiran, dan waktu terakhir diubah. Ketuk petak untuk membuka itemnya.
+- **Tabel** menampilkan isi sebagai tabel sungguhan dengan kolom **Judul**, **Kategori**, **Folder**, dan **Terakhir diubah**. Di HP tabel bisa digulir ke samping. Ketuk baris untuk membuka itemnya.
+- Ketiga tampilan bekerja sama dengan folder, label, sortir, dan pencarian. Mode **Tandai beberapa** juga tetap bisa dipakai di semua tampilan: centang itemnya (atau ketuk petak/barisnya saat mode tandai aktif), lalu pakai bilah tandai seperti biasa. Menyeret item ke chip folder juga tetap bisa dari Grid dan Tabel.
+- Pilihan tampilan **tersimpan di brankas** dan ikut tersinkron antar perangkat, sama seperti pilihan sortir — perangkat lain yang membuka brankas yang sama akan memakai tampilan yang terakhir dipilih.
 
 ## Label (lintas kategori)
 

@@ -70,6 +70,7 @@ Kampil ditujukan untuk pemakaian pribadi, bukan untuk berbagi akses dengan tim. 
 - **Folder di dalam tiap kategori** — kelompokkan item di Kontak, Rekening, Akun Login, Kode/Skrip, Catatan, dan Berkas ke dalam folder buatanmu sendiri.
 - **Label lintas kategori dengan warna custom** — tandai item dari kategori berbeda dengan satu label yang sama, misalnya label untuk akun medsos, rekening bank, dan kode sekaligus. Label juga bisa ditempel ke folder.
 - **Sortir daftar yang fleksibel** — urutkan item berdasarkan Judul (A–Z / Z–A) atau Waktu diubah (Terbaru / Terlama), dengan arah urutan yang bisa dibalik.
+- **Pilihan tampilan Grid / Tabel / List** — daftar isi bisa ditampilkan sebagai petak kartu ringkas (**Grid**, 2 kolom di HP dan lebih banyak di layar lebar), tabel sungguhan (**Tabel**, kolom Judul, Kategori, Folder, dan Terakhir diubah — di HP bisa digulir ke samping), atau kartu vertikal seperti semula (**List**, tampilan bawaan). Ketuk petak atau baris untuk membuka item; pilihan tampilan tersimpan di brankas dan ikut tersinkron antar perangkat, seperti pilihan sortir.
 - **Laman utama yang lebih rapi** — panel Folder, Label, dan Urutkan kini berupa accordion yang tertutup secara bawaan dan dibuka hanya saat diperlukan, sehingga laman utama lebih lega dan mudah dibaca, terutama di HP.
 - **Tombol mengambang ala Drive Mobile** — tombol **+ Tambah isi** di kanan bawah kini mengembangkan menu pilihan saat diketuk (**Tambah isi**, **Tandai beberapa** sebagai akses cepat, **Folder baru**, dan **Label baru**), dan tombolnya berubah menjadi **X** untuk menutup menu.
 - **Tambah langsung dari folder atau label** — saat sebuah folder atau label sedang dibuka, tombol Tambah membuat item baru yang otomatis masuk ke folder itu atau otomatis diberi label itu.
@@ -487,6 +488,14 @@ Arah urutannya bisa dibalik kapan saja (misalnya dari A–Z menjadi Z–A, atau 
 ### Penyimpanan folder dan sortir
 
 Folder dan pilihan sortir tersimpan **terenkripsi** bersama isi brankasmu di perangkat, sama seperti item-itemnya. Keduanya juga **ikut tersinkron lewat Google Drive** melalui file sinkron terenkripsi Kampil, sehingga pengelompokan dan urutan yang kamu atur di satu perangkat tampil sama di perangkat lain yang membuka brankas yang sama dengan master password yang sama.
+
+### Tampilan Grid, Tabel & List
+
+- Di atas daftar isi ada pengalih **Tampilan: Grid / Tabel / List**. **List** adalah tampilan bawaan — kartu vertikal satu per item seperti semula, jadi tidak ada yang berubah sebelum kamu memilih tampilan lain.
+- **Grid** menampilkan isi sebagai petak kartu ringkas: 2 kolom di HP, lebih banyak kolom di layar lebar. Tiap petak berisi judul, kategori, info singkat (mis. username, nama pemilik rekening, atau cuplikan catatan — password dan nomor rekening tidak ditampilkan di petak), folder, jumlah lampiran, dan waktu terakhir diubah. Ketuk petak untuk membuka itemnya.
+- **Tabel** menampilkan isi sebagai tabel sungguhan dengan kolom **Judul**, **Kategori**, **Folder**, dan **Terakhir diubah**. Di HP tabel bisa digulir ke samping. Ketuk baris untuk membuka itemnya.
+- Ketiga tampilan bekerja sama dengan folder, label, sortir, dan pencarian. Mode **Tandai beberapa** juga tetap bisa dipakai di semua tampilan: centang itemnya (atau ketuk petak/barisnya saat mode tandai aktif), lalu pakai bilah tandai seperti biasa. Menyeret item ke chip folder juga tetap bisa dari Grid dan Tabel.
+- Pilihan tampilan **tersimpan di brankas** dan ikut tersinkron antar perangkat, sama seperti pilihan sortir — perangkat lain yang membuka brankas yang sama akan memakai tampilan yang terakhir dipilih.
 
 ---
 
