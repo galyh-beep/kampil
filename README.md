@@ -44,7 +44,7 @@ Kampil ditujukan untuk pemakaian pribadi, bukan untuk berbagi akses dengan tim. 
 
 ## Fitur utama
 
-### 5 kategori isi brankas
+### 6 kategori isi brankas
 
 | Kategori | Isi yang disimpan | Contoh |
 |---|---|---|
@@ -53,6 +53,7 @@ Kampil ditujukan untuk pemakaian pribadi, bukan untuk berbagi akses dengan tim. 
 | Akun Login | Username, email, password, dan alamat layanan | Email, media sosial, akses admin web, layanan Google |
 | Kode | Potongan kode dan skrip, seperti di notepad untuk programmer | JavaScript, HTML, CSS, Apps Script, konfigurasi |
 | Catatan | Catatan bebas seperti di aplikasi Keep | PIN cadangan, jawaban pertanyaan keamanan, pengingat akses |
+| Berkas | File yang berdiri sendiri (gambar, PDF, dokumen) | Scan sertifikat, ijazah, dokumen penting |
 
 ### Fitur keamanan dan pendukung
 
@@ -64,7 +65,9 @@ Kampil ditujukan untuk pemakaian pribadi, bukan untuk berbagi akses dengan tim. 
 - **Tampilan kode dengan nomor baris dan font berwarna** — script/kode yang disimpan di kategori Kode tampil dengan nomor baris di sisi kiri setiap baris dan syntax highlighting, sehingga kata kunci, string, komentar, angka, tag/atribut HTML, properti CSS, dan warna hex tampil dengan warna berbeda dan mudah dibaca.
 - **Format teks, daftar, blok kode, dan tabel di dalam Catatan** — isi catatan kini mendukung huruf tebal, miring, dan garis bawah, daftar bullet, bernomor, dan berhuruf beserta turunannya lewat tabulasi, blok kode, dan tabel. Teks yang diapit tiga backtick tampil sebagai kolom khusus dengan label bahasa, tombol Salin, nomor baris, dan font berwarna; teks yang ditulis sebagai tabel dengan pemisah `|` tampil sebagai tabel sungguhan yang bisa digulir. Teks biasa di luar keduanya tetap tampil sebagai paragraf biasa.
 - **Kontak dengan banyak nomor dan email** — satu kontak bisa menyimpan nomor HP dan email lebih dari satu, masing-masing sebagai baris sendiri yang bisa ditambah, dihapus, dan disalin satu per satu.
-- **Folder di dalam tiap kategori** — kelompokkan item di Kontak, Rekening, Akun Login, Kode/Skrip, dan Catatan ke dalam folder buatanmu sendiri.
+- **Lampiran file di tiap item** — semua kategori bisa dilampiri file (satu item boleh banyak lampiran) — misalnya scan KTP menempel di kontaknya atau PDF polis menempel di rekeningnya. Di editor item ada tombol **Lampirkan file**; lampiran tampil di kartu item dan di editor dengan nama file dan ukurannya, lengkap dengan tombol **Pratinjau** (gambar & PDF), **Unduh**, dan **Hapus lampiran**. Menghapus item ikut menghapus lampirannya, dengan konfirmasi seperti biasa.
+- **Kategori Berkas** — tempat file yang berdiri sendiri dan tidak terikat ke satu item — misalnya kumpulan scan sertifikat. Berkas punya semua yang dimiliki kategori lain: folder di dalamnya, label lintas kategori, sortir, dan pencarian. Item Berkas berisi nama file, jenis/ukuran file, dan catatan singkat opsional.
+- **Folder di dalam tiap kategori** — kelompokkan item di Kontak, Rekening, Akun Login, Kode/Skrip, Catatan, dan Berkas ke dalam folder buatanmu sendiri.
 - **Label lintas kategori dengan warna custom** — tandai item dari kategori berbeda dengan satu label yang sama, misalnya label untuk akun medsos, rekening bank, dan kode sekaligus. Label juga bisa ditempel ke folder.
 - **Sortir daftar yang fleksibel** — urutkan item berdasarkan Judul (A–Z / Z–A) atau Waktu diubah (Terbaru / Terlama), dengan arah urutan yang bisa dibalik.
 - **Laman utama yang lebih rapi** — panel Folder, Label, dan Urutkan kini berupa accordion yang tertutup secara bawaan dan dibuka hanya saat diperlukan, sehingga laman utama lebih lega dan mudah dibaca, terutama di HP.
@@ -387,9 +390,33 @@ Dalam satu catatan, kamu bebas mencampur ketiganya secara berurutan: tulis parag
 
 ---
 
+## Lampiran & kategori Berkas
+
+### Lampiran di tiap item
+
+- Semua kategori (Kontak, Rekening / Akun Bank, Akun Login, Kode / Skrip, Catatan, dan Berkas) bisa dilampiri file. Satu item boleh punya **lebih dari satu lampiran**.
+- Di editor item, ketuk **Lampirkan file** lalu pilih file-nya (boleh beberapa sekaligus). Untuk item yang sudah tersimpan, lampiran langsung dienkripsi dan disimpan, lalu tampil di editor dan di kartu item. Untuk item baru, lampiran bertanda **Belum tersimpan** dan baru terenkripsi + tampil di kartu setelah item disimpan — membatalkan editor membuang pilihan yang belum tersimpan.
+- Lampiran tampil dengan **nama file dan ukurannya**, lengkap dengan tombol **Pratinjau** (khusus gambar dan PDF), **Unduh**, dan **Hapus lampiran**.
+- **Menghapus item ikut menghapus lampirannya**, dengan konfirmasi penghapusan seperti biasa. Menghapus lampiran saja tidak menghapus itemnya.
+
+### Kategori Berkas
+
+- Kategori ke-6, **Berkas**, adalah tempat file yang berdiri sendiri dan tidak terikat ke satu item — misalnya scan sertifikat, ijazah, atau dokumen penting lain.
+- Buat lewat **+ Tambah isi → kategori Berkas → Pilih berkas**. Item Berkas berisi nama file, jenis/ukuran file, nama tampilan (bawaan: nama file, bisa diubah), dan catatan singkat opsional.
+- Berkas punya semua yang dimiliki kategori lain: **folder** di dalamnya, **label** lintas kategori, **sortir**, dan **pencarian** (nama file ikut dicari). Berkas utama bisa diganti lewat editor (**Ganti berkas** — berkas lama terhapus permanen setelah berkas baru tersimpan terenkripsi), dipratinjau (gambar/PDF), dan diunduh.
+
+### Batas dan keamanan file
+
+- **Maks 10 MB per file.** File yang melewati batas ditolak dengan pesan yang jelas dan tidak disimpan.
+- Jenis yang didukung: **gambar, PDF, dan dokumen umum** (Word, Excel, PowerPoint, teks, CSV, RTF, ODF). Video dan file program tidak didukung — Kampil dirancang untuk dokumen penting, bukan penyimpanan video besar.
+- File **dienkripsi dengan kunci brankas yang sama (AES-256-GCM, kunci VEK) sebelum disimpan** dan tersimpan terenkripsi di perangkat. Pratinjau hanya menampilkan hasil dekripsi di memori; **Unduh** mengunduh file asli yang sudah terdekripsi.
+- File terenkripsi **ikut ke dalam backup .kampil dan sinkronisasi Drive** (`kampil-sync.kampil`), jadi backup dan sinkron akan lebih berat sebanding dengan total ukuran file yang disimpan.
+
+---
+
 ## Folder dan sortir
 
-Seiring isi brankas bertambah, daftar item di tiap kategori bisa menjadi panjang. Folder dan sortir membantu menjaga daftar tetap rapi dan mudah dicari, tanpa mengubah lima kategori utama Kampil.
+Seiring isi brankas bertambah, daftar item di tiap kategori bisa menjadi panjang. Folder dan sortir membantu menjaga daftar tetap rapi dan mudah dicari, tanpa mengubah enam kategori utama Kampil.
 
 Di laman utama, panel yang berisi **Folder**, **Label**, dan **Urutkan** kini berupa **accordion** — tertutup secara bawaan dan dibuka hanya saat diperlukan. Ketuk judul panel untuk mengembangkannya saat kamu perlu memilih folder, menyaring label, atau mengubah urutan, lalu tutup lagi agar laman utama tetap bersih dan lega. Kategori, pencarian, dan daftar item jadi lebih mudah dibaca, terutama di HP.
 
@@ -588,6 +615,8 @@ Backup otomatis mengunggah file `.kampil` terenkripsi ke akun Google Drive milik
 - Backup hanya berjalan **saat brankas dalam keadaan terbuka**. Jika Kampil tertutup atau terkunci pada jadwal backup, backup tidak dipaksakan berjalan di latar belakang.
 - File yang diunggah adalah file terenkripsi yang sama seperti hasil ekspor manual. Google Drive hanya menyimpan filenya dan tidak bisa membaca isinya.
 - Di panel **Backup & Drive** kamu bisa melihat status dan waktu backup terakhir.
+- **Konflik digabung, bukan ditimpa:** bila dua perangkat mengubah isi sebelum sempat sinkron, isi kedua perangkat **digabungkan** — item, folder, label, lampiran, dan berkas dari kedua sisi sama-sama dipertahankan. Salinan versi yang lebih lama tetap disimpan sebagai `kampil-konflik-TTTTBBHH-jjmmdd.kampil` di folder Kampil dan bisa dibuka lewat **Impor file .kampil**.
+- **File tidak pernah tertimpa sinkronisasi:** lampiran dan berkas ikut tersinkron dalam keadaan terenkripsi di dalam `kampil-sync.kampil`. Sinkronisasi tidak pernah menimpa atau menghapus file yang sudah tersimpan di perangkat lain — file hanya terhapus bila kamu menghapusnya sendiri secara eksplisit (hapus lampiran, hapus item, atau ganti berkas). Perangkat baru selalu **menarik data dari Drive dulu** sebelum mengirim apa pun.
 
 ### Folder Kampil di Drive bersifat private
 
